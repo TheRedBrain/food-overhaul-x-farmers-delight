@@ -13,6 +13,8 @@ import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.resource.ResourcePackActivationType;
 import net.fabricmc.loader.api.FabricLoader;
 import net.fabricmc.loader.api.ModContainer;
+import net.minecraft.entity.effect.StatusEffect;
+import net.minecraft.registry.entry.RegistryEntry;
 import net.minecraft.text.Text;
 import net.minecraft.util.Identifier;
 import org.slf4j.Logger;
@@ -47,6 +49,64 @@ public class FoodOverhaulXFarmersDelightRefabricated implements ModInitializer {
 		}
 	}
 
+	public static RegistryEntry<StatusEffect> APPLE_CIDER_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> APPLE_PIE_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> BEACON_AND_EGGS_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> BEACON_SANDWICH_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> BAKED_COD_STEW_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> BARBECUE_STICK_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> BEEF_STEW_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> BONE_BROTH_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> CABBAGE_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> CABBAGE_ROLLS_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> CHICKEN_SANDWICH_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> CHICKEN_SOUP_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> CHOCOLATE_PIE_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> COD_ROLL_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> COOKED_RICE_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> DUMPLINGS_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> EGG_SANDWICH_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> FISH_STEW_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> FRIED_EGG_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> FRIED_RICE_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> FRUIT_SALAD_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> GLOW_BERRY_CUSTARD_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> GRILLED_SALMON_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> HAM_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> HAMBURGER_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> HONEY_COOKIE_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> HONEY_GLAZED_HAM_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> HOT_COCOA_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> KELP_ROLL_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> MELON_JUICE_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> MELON_POPSICLE_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> MIXED_SALAD_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> MUSHROOM_RICE_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> MUTTON_WRAP_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> NETHER_SALAD_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> NOODLE_SOUP_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> ONION_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> PASTA_WITH_MEATBALLS_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> PASTA_WITH_MUTTON_CHOP_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> PUMPKIN_SLICE_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> PUMPKIN_SOUP_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> RATATOUILLE_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> RAW_PASTA_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> ROAST_CHICKEN_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> ROASTED_MUTTON_CHOPS_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> SALMON_ROLL_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> SHEPHERDS_PIE_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> SMOKED_HAM_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> SQUID_INK_PASTA_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> STEAK_AND_POTATOES_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> STUFFED_POTATO_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> STUFFED_PUMPKIN_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> SWEET_BERRY_CHEESECAKE_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> SWEET_BERRY_COOKIE_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> TOMATO_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> TOMATO_SAUCE_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> VEGETABLE_NOODLES_FOOD_EFFECT;
+	public static RegistryEntry<StatusEffect> VEGETABLE_SOUP_FOOD_EFFECT;
 
 	@Override
 	public void onInitialize() {
