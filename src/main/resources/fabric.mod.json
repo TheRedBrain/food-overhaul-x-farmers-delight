@@ -15,16 +15,16 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.github.theredbrain.foodoverhaulxfarmersdelight.FoodOverhaulXFarmersDelight"
+			"com.github.theredbrain.foodoverhaulxfarmersdelightrefabricated.FoodOverhaulXFarmersDelightRefabricated"
 		],
 		"client": [
-			"com.github.theredbrain.foodoverhaulxfarmersdelight.FoodOverhaulXFarmersDelightClient"
+			"com.github.theredbrain.foodoverhaulxfarmersdelightrefabricated.FoodOverhaulXFarmersDelightRefabricatedClient"
 		]
 	},
 	"mixins": [
 		"foodoverhaulxfarmersdelightrefabricated.mixins.json",
 		{
-			"config": "foodoverhaulxfarmersdelight.client.mixins.json",
+			"config": "foodoverhaulxfarmersdelightrefabricated.client.mixins.json",
 			"environment": "client"
 		}
 	],

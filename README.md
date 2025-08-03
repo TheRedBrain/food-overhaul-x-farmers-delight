@@ -1,9 +1,11 @@
-# Fabric Example Mod
+# Food Overhaul - Vanilla Foods
 
-## Setup
+An addon for [Food Overhaul](https://github.com/TheRedBrain/food-overhaul), that adds support for Farmer's Delight Refabricated.
 
-For setup instructions please see the [fabric documentation page](https://docs.fabricmc.net/develop/getting-started/setting-up-a-development-environment) that relates to the IDE that you are using.
+Adds a collection of food effects, that are designed to be used with food items added by vanilla Minecraft.
 
-## License
+To add the food effects to their respective items, [Default Components](https://modrinth.com/mod/default-components) is required.
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+Installing [Health Regeneration Overhaul](https://github.com/TheRedBrain/health-regeneration-overhaul), [Mana Attributes](https://github.com/TheRedBrain/mana-attributes), [Overhauled Damage](https://github.com/TheRedBrain/overhauled-damage) and/or [Stamina Attributes](https://github.com/TheRedBrain/stamina-attributes) gives most food effects additional attributes.
+
+Mods like [Food Effect Tooltips](https://github.com/DaFuqs/FoodEffectTooltips) are recommended.
