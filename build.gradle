@@ -1,5 +1,5 @@
 plugins {
-	id 'fabric-loom' version '1.11-SNAPSHOT'
+	id 'fabric-loom' version "${loom_version}"
 	id "com.matthewprenger.cursegradle" version "1.4.0"
 	id "com.github.breadmoirai.github-release" version "2.4.1"
 	id "com.modrinth.minotaur" version "2.+"
@@ -13,22 +13,6 @@ base {
 }
 
 repositories {
-	// Farmers Delight Refabricated
-	maven {
-		name = "Greenhouse Maven"
-		url = 'https://repo.greenhouse.house/releases/'
-	}
-//	maven {
-//		name = "Greenhouse Maven"
-//		url = 'https://repo.greenhouse.house/snapshots/' // Porting Lib Hotfixes
-//	}
-//	maven { url "https://mvn.devos.one/snapshots/" } // Porting Lib Betas
-	maven {
-		url "https://jitpack.io/" // Fabric ASM
-		content {
-			excludeGroup "io.github.fabricators_of_create"
-		}
-	}
 
 	// Fzzy Config
 	maven {
@@ -42,6 +26,25 @@ repositories {
 		url = "https://api.modrinth.com/maven"
 		content {
 			includeGroup "maven.modrinth"
+		}
+	}
+
+	// Farmers Delight Refabricated
+	maven {
+		name = "Greenhouse Maven"
+		url = 'https://maven.greenhouse.lgbt/releases/'
+	}
+	maven { url "https://mvn.devos.one/releases/" } // Porting Lib
+	maven {
+		url "https://maven.jamieswhiteshirt.com/libs-release" // Reach Entity Attributes (Required by Porting Lib)
+		content {
+			includeGroup "com.jamieswhiteshirt"
+		}
+	}
+	maven {
+		url "https://jitpack.io/" // Fabric ASM
+		content {
+			excludeGroup "io.github.fabricators_of_create"
 		}
 	}
 }
@@ -77,16 +80,16 @@ dependencies {
 	modImplementation "maven.modrinth:stamina-attributes:${project.stamina_attributes_version}"
 //	modImplementation(files("libs/stamina-attributes-${project.stamina_attributes_version}.jar"))
 
-	// Overhauled Damage
-	modImplementation "maven.modrinth:overhauled-damage:${project.overhauled_damage_version}"
+	// Overhauled Damage // TODO re-enable
+//	modImplementation "maven.modrinth:overhauled-damage:${project.overhauled_damage_version}"
 //	modImplementation(files("libs/overhauled-damage-${project.overhauled_damage_version}.jar"))
 
 	// Health Regeneration Overhaul
 	modImplementation "maven.modrinth:health-regeneration-overhaul:${project.health_regeneration_overhaul_version}"
 
 	// Food Overhaul
-	modImplementation "maven.modrinth:food-overhaul:${project.food_overhaul_version}"
-//	modImplementation(files("libs/food-overhaul-${project.food_overhaul_version}.jar"))
+//	modImplementation "maven.modrinth:food-overhaul:${project.food_overhaul_version}"
+	modImplementation(files("libs/food-overhaul-${project.food_overhaul_version}.jar"))
 
 	// Resource Bar API
 	modImplementation "maven.modrinth:resource-bar-api:${project.resource_bar_api_version}"
@@ -94,7 +97,7 @@ dependencies {
 	// Farmers Delight Refabricated
 	modImplementation("vectorwing:FarmersDelight:${project.farmers_delight_refabricated_version}") {
 		exclude(group: "net.fabricmc")
-		 exclude(group: "io.github.fabricators-of-create")
+//		 exclude(group: "io.github.fabricators-of-create")
 		// If you want to exclude Porting Lib to instead provide your own version of Porting Lib, uncomment the above line..
 	}
 //	modImplementation "maven.modrinth:farmers-delight-refabricated:${project.farmers_delight_refabricated_version}"

@@ -1,7 +1,9 @@
 package com.github.theredbrain.foodoverhaulxfarmersdelightrefabricated.registry;
 
-import com.github.theredbrain.foodoverhaul.effect.FoodStatusEffect;
+import com.github.theredbrain.foodoverhaul.entity.effect.FoodStatusEffect;
 import com.github.theredbrain.foodoverhaulxfarmersdelightrefabricated.FoodOverhaulXFarmersDelightRefabricated;
+import net.minecraft.entity.attribute.EntityAttributeModifier;
+import net.minecraft.entity.attribute.EntityAttributes;
 import net.minecraft.entity.effect.StatusEffect;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
@@ -69,126 +71,183 @@ public class StatusEffectsRegistry {
 
 	public static void registerEffects() {
 
-//		// region --- Attribute Modifiers ---
-//		APPLE_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.apple_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		BAKED_POTATO_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.baked_potato_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		BEEF_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.beef_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		BEETROOT_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.beetroot_food_effect"), 1.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		BEETROOT_SOUP_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.beetroot_soup_food_effect"), 15.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		BREAD_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.bread_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		BROWN_MUSHROOM_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.brown_mushroom_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		CAKE_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.cake_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		CARROT_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.carrot_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		CHICKEN_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.chicken_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		CHORUS_FRUIT_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.chorus_fruit_food_effect"), 1.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		COCOA_BEANS_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.cocoa_beans_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		COD_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.cod_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		COOKED_BEEF_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.cooked_beef_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		COOKED_CHICKEN_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.cooked_chicken_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		COOKED_COD_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.cooked_cod_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		COOKED_MUTTON_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.cooked_mutton_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		COOKED_PORKCHOP_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.cooked_porkchop_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		COOKED_RABBIT_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.cooked_rabbit_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		COOKED_SALMON_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.cooked_salmon_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		COOKIE_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.cookie_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		DRIED_KELP_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.dried_kelp_food_effect"), 1.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		ENCHANTED_GOLDEN_APPLE_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.enchanted_golden_apple_food_effect"), 15.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		GLOW_BERRIES_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.glow_berries_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		GOLDEN_APPLE_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.golden_apple_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		GOLDEN_CARROT_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.golden_carrot_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		MELON_SLICE_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.melon_slice_food_effect"), 3.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		MUSHROOM_STEW_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.mushroom_stew_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		MUTTON_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.mutton_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		PORKCHOP_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.porkchop_porkchop_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		POTATO_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.potato_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		PUMPKIN_PIE_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.pumpkin_pie_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		RABBIT_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.rabbit_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		RABBIT_STEW_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.rabbit_stew_food_effect"), 15.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		SALMON_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.salmon_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		SUGAR_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.sugar_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		SUSPICIOUS_STEW_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.suspicious_stew_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		SWEET_BERRIES_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.sweet_berries_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		TROPICAL_FISH_FOOD_EFFECT
-//				.addAttributeModifier(EntityAttributes.GENERIC_MAX_HEALTH, FoodOverhaulVanillaFoods.identifier("effect.tropical_fish_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
-//		;
-//		FoodOverhaulVanillaFoods.addModdedAttributesToFoodEffects();
-//		// endregion --- Attribute Modifiers ---
+		// region --- Attribute Modifiers ---
+		APPLE_CIDER_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.apple_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		APPLE_PIE_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.baked_potato_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		BEACON_AND_EGGS_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.beef_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		BEACON_SANDWICH_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.beetroot_food_effect"), 1.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		BAKED_COD_STEW_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.beetroot_soup_food_effect"), 15.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		BARBECUE_STICK_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.bread_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		BEEF_STEW_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.brown_mushroom_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		BONE_BROTH_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.cake_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		CABBAGE_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.carrot_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		CABBAGE_ROLLS_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.chicken_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		CHICKEN_SANDWICH_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.chorus_fruit_food_effect"), 1.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		CHICKEN_SOUP_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.cocoa_beans_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		CHOCOLATE_PIE_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.cod_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		COD_ROLL_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.cooked_beef_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		COOKED_RICE_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.cooked_chicken_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		DUMPLINGS_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.cooked_cod_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		EGG_SANDWICH_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.cooked_mutton_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		FISH_STEW_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.cooked_porkchop_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		FRIED_EGG_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.cooked_rabbit_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		FRIED_RICE_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.cooked_salmon_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		FRUIT_SALAD_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.cookie_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		GLOW_BERRY_CUSTARD_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.dried_kelp_food_effect"), 1.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		GRILLED_SALMON_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.enchanted_golden_apple_food_effect"), 15.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		HAM_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.glow_berries_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		HAMBURGER_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.golden_apple_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		HONEY_COOKIE_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.golden_carrot_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		HONEY_GLAZED_HAM_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.melon_slice_food_effect"), 3.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		HOT_COCOA_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.mushroom_stew_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		KELP_ROLL_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.mutton_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		MELON_JUICE_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.porkchop_porkchop_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		MELON_POPSICLE_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.potato_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		MIXED_SALAD_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.pumpkin_pie_food_effect"), 10.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		MUSHROOM_RICE_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.rabbit_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		MUTTON_WRAP_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.rabbit_stew_food_effect"), 15.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		NETHER_SALAD_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.salmon_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		NOODLE_SOUP_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.sugar_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		ONION_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.suspicious_stew_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		PASTA_WITH_MEATBALLS_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.sweet_berries_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		PASTA_WITH_MUTTON_CHOP_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.tropical_fish_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		PUMPKIN_SLICE_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.tropical_fish_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		PUMPKIN_SOUP_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.tropical_fish_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		RATATOUILLE_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.tropical_fish_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		RAW_PASTA_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.tropical_fish_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		ROAST_CHICKEN_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.tropical_fish_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		ROASTED_MUTTON_CHOPS_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.tropical_fish_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		SALMON_ROLL_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.tropical_fish_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		SHEPHERDS_PIE_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.tropical_fish_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		SMOKED_HAM_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.tropical_fish_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		SQUID_INK_PASTA_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.tropical_fish_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		STEAK_AND_POTATOES_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.tropical_fish_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		STUFFED_POTATO_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.tropical_fish_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		STUFFED_PUMPKIN_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.tropical_fish_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		SWEET_BERRY_CHEESECAKE_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.tropical_fish_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		SWEET_BERRY_COOKIE_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.tropical_fish_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		TOMATO_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.tropical_fish_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		TOMATO_SAUCE_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.tropical_fish_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		VEGETABLE_NOODLES_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.tropical_fish_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		VEGETABLE_SOUP_FOOD_EFFECT
+				.addAttributeModifier(EntityAttributes.MAX_HEALTH, FoodOverhaulXFarmersDelightRefabricated.identifier("effect.tropical_fish_food_effect"), 5.0F, EntityAttributeModifier.Operation.ADD_VALUE)
+		;
+		FoodOverhaulXFarmersDelightRefabricated.addModdedAttributesToFoodEffects();
+		// endregion --- Attribute Modifiers ---
 //
 		// --- Registration ---
 		FoodOverhaulXFarmersDelightRefabricated.APPLE_CIDER_FOOD_EFFECT = register("apple_cider_food_effect", APPLE_CIDER_FOOD_EFFECT);
