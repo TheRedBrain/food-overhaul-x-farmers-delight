@@ -1,23 +1,27 @@
 {
   "add": {
-    "minecraft:food": {
-      "nutrition": 0,
-      "saturation": 0,
-      "effects": [
+    "minecraft:consumable": {
+      "on_consume_effects": [
         {
-          "effect": {
-            "id": "foodoverhaulxfarmersdelightrefabricated:vegetable_soup_food_effect",
-            "amplifier": 0,
-            "duration": 30000,
-            "ambient": false,
-            "show_particles": false,
-            "show_icon": true
-          }
+          "type": "minecraft:apply_effects",
+          "effects": [
+            {
+              "id": "foodoverhaulxfarmersdelightrefabricated:vegetable_soup_food_effect",
+              "amplifier": 0,
+              "duration": 30000,
+              "ambient": false,
+              "show_particles": false,
+              "show_icon": true
+            }
+          ]
         }
-      ],
-      "using_converts_to": {
-        "id": "minecraft:bowl"
-      }
+      ]
+    },
+    "minecraft:use_cooldown": {
+      "seconds": 0.5
     }
-  }
+  },
+  "remove": [
+    "minecraft:food"
+  ]
 }

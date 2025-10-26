@@ -1,20 +1,27 @@
 {
   "add": {
-    "minecraft:food": {
-      "nutrition": 0,
-      "saturation": 0,
-      "effects": [
+    "minecraft:consumable": {
+      "on_consume_effects": [
         {
-          "effect": {
-            "id": "foodoverhaulxfarmersdelightrefabricated:cabbage_rolls_food_effect",
-            "amplifier": 0,
-            "duration": 12000,
-            "ambient": false,
-            "show_particles": false,
-            "show_icon": true
-          }
+          "type": "minecraft:apply_effects",
+          "effects": [
+            {
+              "id": "foodoverhaulxfarmersdelightrefabricated:cabbage_rolls_food_effect",
+              "amplifier": 0,
+              "duration": 12000,
+              "ambient": false,
+              "show_particles": false,
+              "show_icon": true
+            }
+          ]
         }
       ]
+    },
+    "minecraft:use_cooldown": {
+      "seconds": 0.5
     }
-  }
+  },
+  "remove": [
+    "minecraft:food"
+  ]
 }
