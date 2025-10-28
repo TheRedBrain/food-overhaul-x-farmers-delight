@@ -1,15 +1,15 @@
-package com.github.theredbrain.foodoverhaulxfarmersdelightrefabricated.config;
+package com.github.theredbrain.foodoverhaulxfarmersdelight.config;
 
-import com.github.theredbrain.foodoverhaulxfarmersdelightrefabricated.FoodOverhaulXFarmersDelightRefabricated;
+import com.github.theredbrain.foodoverhaulxfarmersdelight.FoodOverhaulXFarmersDelight;
 import me.fzzyhmstrs.fzzy_config.annotations.ConvertFrom;
 import me.fzzyhmstrs.fzzy_config.config.Config;
 import me.fzzyhmstrs.fzzy_config.validation.misc.ValidatedBoolean;
 
-@ConvertFrom(fileName = "server.json5", folder = "foodoverhaulxfarmersdelightrefabricated")
+@ConvertFrom(fileName = "server.json5", folder = "foodoverhaulxfarmersdelight")
 public class ServerConfig extends Config {
 
 	public ServerConfig() {
-		super(FoodOverhaulXFarmersDelightRefabricated.identifier("server"));
+		super(FoodOverhaulXFarmersDelight.identifier("server"));
 	}
 
 	public ValidatedBoolean enable_health_regeneration_overhaul_compatibility = new ValidatedBoolean(true);

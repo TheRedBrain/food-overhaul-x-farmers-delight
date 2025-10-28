@@ -6,7 +6,7 @@
           "type": "minecraft:apply_effects",
           "effects": [
             {
-              "id": "foodoverhaulxfarmersdelightrefabricated:chicken_sandwich_food_effect",
+              "id": "foodoverhaulxfarmersdelight:chicken_sandwich_food_effect",
               "amplifier": 0,
               "duration": 1,
               "ambient": false,

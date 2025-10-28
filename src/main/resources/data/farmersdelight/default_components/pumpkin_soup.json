@@ -6,7 +6,7 @@
           "type": "minecraft:apply_effects",
           "effects": [
             {
-              "id": "foodoverhaulxfarmersdelightrefabricated:pumpkin_soup_food_effect",
+              "id": "foodoverhaulxfarmersdelight:pumpkin_soup_food_effect",
               "amplifier": 0,
               "duration": 24000,
               "ambient": false,

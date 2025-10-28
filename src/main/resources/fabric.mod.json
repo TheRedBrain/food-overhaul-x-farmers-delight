@@ -1,6 +1,6 @@
 {
 	"schemaVersion": 1,
-	"id": "foodoverhaulxfarmersdelightrefabricated",
+	"id": "foodoverhaulxfarmersdelight",
 	"version": "${version}",
 	"name": "Food Overhaul X Farmers Delight Refabricated",
 	"description": "Adds 'Food Overhaul' support to 'Farmers Delight Refabricated'.",
@@ -8,25 +8,21 @@
 		"TheRedBrain"
 	],
 	"contact": {
-		"sources": "https://github.com/TheRedBrain/food-overhaul-x-farmers-delight-refabricated"
+		"sources": "https://github.com/TheRedBrain/food-overhaul-x-farmers-delight"
 	},
 	"license": "MIT",
-	"icon": "assets/foodoverhaulxfarmersdelightrefabricated/icon.png",
+	"icon": "assets/foodoverhaulxfarmersdelight/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.github.theredbrain.foodoverhaulxfarmersdelightrefabricated.FoodOverhaulXFarmersDelightRefabricated"
+			"com.github.theredbrain.foodoverhaulxfarmersdelight.FoodOverhaulXFarmersDelight"
 		],
 		"client": [
-			"com.github.theredbrain.foodoverhaulxfarmersdelightrefabricated.FoodOverhaulXFarmersDelightRefabricatedClient"
+			"com.github.theredbrain.foodoverhaulxfarmersdelight.FoodOverhaulXFarmersDelightClient"
 		]
 	},
 	"mixins": [
-		"foodoverhaulxfarmersdelightrefabricated.mixins.json",
-		{
-			"config": "foodoverhaulxfarmersdelightrefabricated.client.mixins.json",
-			"environment": "client"
-		}
+		"foodoverhaulxfarmersdelight.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=${loader_version}",

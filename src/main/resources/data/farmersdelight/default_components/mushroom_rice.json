@@ -6,7 +6,7 @@
           "type": "minecraft:apply_effects",
           "effects": [
             {
-              "id": "foodoverhaulxfarmersdelightrefabricated:mushroom_rice_food_effect",
+              "id": "foodoverhaulxfarmersdelight:mushroom_rice_food_effect",
               "amplifier": 0,
               "duration": 1,
               "ambient": false,

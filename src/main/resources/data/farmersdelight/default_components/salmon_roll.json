@@ -6,7 +6,7 @@
           "type": "minecraft:apply_effects",
           "effects": [
             {
-              "id": "foodoverhaulxfarmersdelightrefabricated:salmon_roll_food_effect",
+              "id": "foodoverhaulxfarmersdelight:salmon_roll_food_effect",
               "amplifier": 0,
               "duration": 30000,
               "ambient": false,

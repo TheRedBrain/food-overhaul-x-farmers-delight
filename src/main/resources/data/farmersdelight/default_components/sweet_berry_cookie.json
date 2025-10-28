@@ -6,7 +6,7 @@
           "type": "minecraft:apply_effects",
           "effects": [
             {
-              "id": "foodoverhaulxfarmersdelightrefabricated:sweet_berry_cookie_food_effect",
+              "id": "foodoverhaulxfarmersdelight:sweet_berry_cookie_food_effect",
               "amplifier": 0,
               "duration": 12000,
               "ambient": false,

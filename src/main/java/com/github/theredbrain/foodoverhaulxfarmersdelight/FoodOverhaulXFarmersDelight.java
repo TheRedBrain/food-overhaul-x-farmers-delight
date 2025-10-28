@@ -1,12 +1,12 @@
-package com.github.theredbrain.foodoverhaulxfarmersdelightrefabricated;
+package com.github.theredbrain.foodoverhaulxfarmersdelight;
 
-import com.github.theredbrain.foodoverhaulxfarmersdelightrefabricated.compat.HealthRegenerationOverhaulCompat;
-import com.github.theredbrain.foodoverhaulxfarmersdelightrefabricated.compat.ManaAttributesCompat;
-import com.github.theredbrain.foodoverhaulxfarmersdelightrefabricated.compat.OverhauledDamageCompat;
-import com.github.theredbrain.foodoverhaulxfarmersdelightrefabricated.compat.StaminaAttributesCompat;
-import com.github.theredbrain.foodoverhaulxfarmersdelightrefabricated.config.ServerConfig;
-import com.github.theredbrain.foodoverhaulxfarmersdelightrefabricated.registry.BlockRegistry;
-import com.github.theredbrain.foodoverhaulxfarmersdelightrefabricated.registry.StatusEffectsRegistry;
+import com.github.theredbrain.foodoverhaulxfarmersdelight.compat.HealthRegenerationOverhaulCompat;
+import com.github.theredbrain.foodoverhaulxfarmersdelight.compat.ManaAttributesCompat;
+import com.github.theredbrain.foodoverhaulxfarmersdelight.compat.OverhauledDamageCompat;
+import com.github.theredbrain.foodoverhaulxfarmersdelight.compat.StaminaAttributesCompat;
+import com.github.theredbrain.foodoverhaulxfarmersdelight.config.ServerConfig;
+import com.github.theredbrain.foodoverhaulxfarmersdelight.registry.BlockRegistry;
+import com.github.theredbrain.foodoverhaulxfarmersdelight.registry.StatusEffectsRegistry;
 import me.fzzyhmstrs.fzzy_config.api.ConfigApiJava;
 import net.fabricmc.api.ModInitializer;
 
@@ -24,8 +24,8 @@ import java.util.Optional;
 
 import static net.fabricmc.fabric.api.resource.ResourceManagerHelper.registerBuiltinResourcePack;
 
-public class FoodOverhaulXFarmersDelightRefabricated implements ModInitializer {
-	public static final String MOD_ID = "foodoverhaulxfarmersdelightrefabricated";
+public class FoodOverhaulXFarmersDelight implements ModInitializer {
+	public static final String MOD_ID = "foodoverhaulxfarmersdelight";
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 	public static ServerConfig SERVER_CONFIG;
 

@@ -1,0 +1,79 @@
+{
+  "variants": {
+    "facing=east,bites=4": {
+      "model": "farmersdelight:block/stuffed_pumpkin_block_stage3",
+      "y": 90
+    },
+    "facing=east,bites=3": {
+      "model": "farmersdelight:block/stuffed_pumpkin_block_stage3",
+      "y": 90
+    },
+    "facing=east,bites=2": {
+      "model": "farmersdelight:block/stuffed_pumpkin_block_stage2",
+      "y": 90
+    },
+    "facing=east,bites=1": {
+      "model": "farmersdelight:block/stuffed_pumpkin_block_stage1",
+      "y": 90
+    },
+    "facing=east,bites=0": {
+      "model": "farmersdelight:block/stuffed_pumpkin_block_stage0",
+      "y": 90
+    },
+    "facing=north,bites=4": {
+      "model": "farmersdelight:block/stuffed_pumpkin_block_stage3"
+    },
+    "facing=north,bites=3": {
+      "model": "farmersdelight:block/stuffed_pumpkin_block_stage3"
+    },
+    "facing=north,bites=2": {
+      "model": "farmersdelight:block/stuffed_pumpkin_block_stage2"
+    },
+    "facing=north,bites=1": {
+      "model": "farmersdelight:block/stuffed_pumpkin_block_stage1"
+    },
+    "facing=north,bites=0": {
+      "model": "farmersdelight:block/stuffed_pumpkin_block_stage0"
+    },
+    "facing=south,bites=4": {
+      "model": "farmersdelight:block/stuffed_pumpkin_block_stage3",
+      "y": 180
+    },
+    "facing=south,bites=3": {
+      "model": "farmersdelight:block/stuffed_pumpkin_block_stage3",
+      "y": 180
+    },
+    "facing=south,bites=2": {
+      "model": "farmersdelight:block/stuffed_pumpkin_block_stage2",
+      "y": 180
+    },
+    "facing=south,bites=1": {
+      "model": "farmersdelight:block/stuffed_pumpkin_block_stage1",
+      "y": 180
+    },
+    "facing=south,bites=0": {
+      "model": "farmersdelight:block/stuffed_pumpkin_block_stage0",
+      "y": 180
+    },
+    "facing=west,bites=4": {
+      "model": "farmersdelight:block/stuffed_pumpkin_block_stage3",
+      "y": 270
+    },
+    "facing=west,bites=3": {
+      "model": "farmersdelight:block/stuffed_pumpkin_block_stage3",
+      "y": 270
+    },
+    "facing=west,bites=2": {
+      "model": "farmersdelight:block/stuffed_pumpkin_block_stage2",
+      "y": 270
+    },
+    "facing=west,bites=1": {
+      "model": "farmersdelight:block/stuffed_pumpkin_block_stage1",
+      "y": 270
+    },
+    "facing=west,bites=0": {
+      "model": "farmersdelight:block/stuffed_pumpkin_block_stage0",
+      "y": 270
+    }
+  }
+}

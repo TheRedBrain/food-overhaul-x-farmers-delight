@@ -6,7 +6,7 @@
           "type": "minecraft:apply_effects",
           "effects": [
             {
-              "id": "foodoverhaulxfarmersdelightrefabricated:glow_berry_custard_food_effect",
+              "id": "foodoverhaulxfarmersdelight:glow_berry_custard_food_effect",
               "amplifier": 0,
               "duration": 12000,
               "ambient": false,

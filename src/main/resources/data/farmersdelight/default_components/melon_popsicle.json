@@ -6,7 +6,7 @@
           "type": "minecraft:apply_effects",
           "effects": [
             {
-              "id": "foodoverhaulxfarmersdelightrefabricated:melon_popsicle_food_effect",
+              "id": "foodoverhaulxfarmersdelight:melon_popsicle_food_effect",
               "amplifier": 0,
               "duration": 12000,
               "ambient": false,
