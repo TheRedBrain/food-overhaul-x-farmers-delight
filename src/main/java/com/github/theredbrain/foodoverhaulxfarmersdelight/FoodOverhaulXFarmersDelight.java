@@ -6,6 +6,7 @@ import com.github.theredbrain.foodoverhaulxfarmersdelight.compat.OverhauledDamag
 import com.github.theredbrain.foodoverhaulxfarmersdelight.compat.StaminaAttributesCompat;
 import com.github.theredbrain.foodoverhaulxfarmersdelight.config.ServerConfig;
 import com.github.theredbrain.foodoverhaulxfarmersdelight.registry.BlockRegistry;
+import com.github.theredbrain.foodoverhaulxfarmersdelight.registry.ModifyDataComponentHelper;
 import com.github.theredbrain.foodoverhaulxfarmersdelight.registry.StatusEffectsRegistry;
 import me.fzzyhmstrs.fzzy_config.api.ConfigApiJava;
 import net.fabricmc.api.ModInitializer;
@@ -115,6 +116,8 @@ public class FoodOverhaulXFarmersDelight implements ModInitializer {
 
 		BlockRegistry.init();
 		StatusEffectsRegistry.registerEffects();
+
+		ModifyDataComponentHelper.init();
 	}
 
 	static {
