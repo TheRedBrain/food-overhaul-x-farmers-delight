@@ -13,10 +13,10 @@ import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.resource.ResourcePackActivationType;
 import net.fabricmc.loader.api.FabricLoader;
 import net.fabricmc.loader.api.ModContainer;
-import net.minecraft.entity.effect.StatusEffect;
-import net.minecraft.registry.entry.RegistryEntry;
-import net.minecraft.text.Text;
-import net.minecraft.util.Identifier;
+import net.minecraft.core.Holder;
+import net.minecraft.network.chat.Component;
+import net.minecraft.resources.Identifier;
+import net.minecraft.world.effect.MobEffect;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -49,64 +49,64 @@ public class FoodOverhaulXFarmersDelight implements ModInitializer {
 		}
 	}
 
-	public static RegistryEntry<StatusEffect> APPLE_CIDER_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> APPLE_PIE_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> BEACON_AND_EGGS_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> BEACON_SANDWICH_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> BAKED_COD_STEW_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> BARBECUE_STICK_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> BEEF_STEW_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> BONE_BROTH_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> CABBAGE_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> CABBAGE_ROLLS_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> CHICKEN_SANDWICH_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> CHICKEN_SOUP_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> CHOCOLATE_PIE_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> COD_ROLL_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> COOKED_RICE_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> DUMPLINGS_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> EGG_SANDWICH_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> FISH_STEW_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> FRIED_EGG_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> FRIED_RICE_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> FRUIT_SALAD_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> GLOW_BERRY_CUSTARD_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> GRILLED_SALMON_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> HAM_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> HAMBURGER_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> HONEY_COOKIE_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> HONEY_GLAZED_HAM_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> HOT_COCOA_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> KELP_ROLL_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> MELON_JUICE_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> MELON_POPSICLE_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> MIXED_SALAD_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> MUSHROOM_RICE_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> MUTTON_WRAP_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> NETHER_SALAD_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> NOODLE_SOUP_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> ONION_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> PASTA_WITH_MEATBALLS_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> PASTA_WITH_MUTTON_CHOP_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> PUMPKIN_SLICE_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> PUMPKIN_SOUP_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> RATATOUILLE_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> RAW_PASTA_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> ROAST_CHICKEN_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> ROASTED_MUTTON_CHOPS_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> SALMON_ROLL_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> SHEPHERDS_PIE_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> SMOKED_HAM_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> SQUID_INK_PASTA_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> STEAK_AND_POTATOES_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> STUFFED_POTATO_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> STUFFED_PUMPKIN_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> SWEET_BERRY_CHEESECAKE_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> SWEET_BERRY_COOKIE_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> TOMATO_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> TOMATO_SAUCE_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> VEGETABLE_NOODLES_FOOD_EFFECT;
-	public static RegistryEntry<StatusEffect> VEGETABLE_SOUP_FOOD_EFFECT;
+	public static Holder<MobEffect> APPLE_CIDER_FOOD_EFFECT;
+	public static Holder<MobEffect> APPLE_PIE_FOOD_EFFECT;
+	public static Holder<MobEffect> BEACON_AND_EGGS_FOOD_EFFECT;
+	public static Holder<MobEffect> BEACON_SANDWICH_FOOD_EFFECT;
+	public static Holder<MobEffect> BAKED_COD_STEW_FOOD_EFFECT;
+	public static Holder<MobEffect> BARBECUE_STICK_FOOD_EFFECT;
+	public static Holder<MobEffect> BEEF_STEW_FOOD_EFFECT;
+	public static Holder<MobEffect> BONE_BROTH_FOOD_EFFECT;
+	public static Holder<MobEffect> CABBAGE_FOOD_EFFECT;
+	public static Holder<MobEffect> CABBAGE_ROLLS_FOOD_EFFECT;
+	public static Holder<MobEffect> CHICKEN_SANDWICH_FOOD_EFFECT;
+	public static Holder<MobEffect> CHICKEN_SOUP_FOOD_EFFECT;
+	public static Holder<MobEffect> CHOCOLATE_PIE_FOOD_EFFECT;
+	public static Holder<MobEffect> COD_ROLL_FOOD_EFFECT;
+	public static Holder<MobEffect> COOKED_RICE_FOOD_EFFECT;
+	public static Holder<MobEffect> DUMPLINGS_FOOD_EFFECT;
+	public static Holder<MobEffect> EGG_SANDWICH_FOOD_EFFECT;
+	public static Holder<MobEffect> FISH_STEW_FOOD_EFFECT;
+	public static Holder<MobEffect> FRIED_EGG_FOOD_EFFECT;
+	public static Holder<MobEffect> FRIED_RICE_FOOD_EFFECT;
+	public static Holder<MobEffect> FRUIT_SALAD_FOOD_EFFECT;
+	public static Holder<MobEffect> GLOW_BERRY_CUSTARD_FOOD_EFFECT;
+	public static Holder<MobEffect> GRILLED_SALMON_FOOD_EFFECT;
+	public static Holder<MobEffect> HAM_FOOD_EFFECT;
+	public static Holder<MobEffect> HAMBURGER_FOOD_EFFECT;
+	public static Holder<MobEffect> HONEY_COOKIE_FOOD_EFFECT;
+	public static Holder<MobEffect> HONEY_GLAZED_HAM_FOOD_EFFECT;
+	public static Holder<MobEffect> HOT_COCOA_FOOD_EFFECT;
+	public static Holder<MobEffect> KELP_ROLL_FOOD_EFFECT;
+	public static Holder<MobEffect> MELON_JUICE_FOOD_EFFECT;
+	public static Holder<MobEffect> MELON_POPSICLE_FOOD_EFFECT;
+	public static Holder<MobEffect> MIXED_SALAD_FOOD_EFFECT;
+	public static Holder<MobEffect> MUSHROOM_RICE_FOOD_EFFECT;
+	public static Holder<MobEffect> MUTTON_WRAP_FOOD_EFFECT;
+	public static Holder<MobEffect> NETHER_SALAD_FOOD_EFFECT;
+	public static Holder<MobEffect> NOODLE_SOUP_FOOD_EFFECT;
+	public static Holder<MobEffect> ONION_FOOD_EFFECT;
+	public static Holder<MobEffect> PASTA_WITH_MEATBALLS_FOOD_EFFECT;
+	public static Holder<MobEffect> PASTA_WITH_MUTTON_CHOP_FOOD_EFFECT;
+	public static Holder<MobEffect> PUMPKIN_SLICE_FOOD_EFFECT;
+	public static Holder<MobEffect> PUMPKIN_SOUP_FOOD_EFFECT;
+	public static Holder<MobEffect> RATATOUILLE_FOOD_EFFECT;
+	public static Holder<MobEffect> RAW_PASTA_FOOD_EFFECT;
+	public static Holder<MobEffect> ROAST_CHICKEN_FOOD_EFFECT;
+	public static Holder<MobEffect> ROASTED_MUTTON_CHOPS_FOOD_EFFECT;
+	public static Holder<MobEffect> SALMON_ROLL_FOOD_EFFECT;
+	public static Holder<MobEffect> SHEPHERDS_PIE_FOOD_EFFECT;
+	public static Holder<MobEffect> SMOKED_HAM_FOOD_EFFECT;
+	public static Holder<MobEffect> SQUID_INK_PASTA_FOOD_EFFECT;
+	public static Holder<MobEffect> STEAK_AND_POTATOES_FOOD_EFFECT;
+	public static Holder<MobEffect> STUFFED_POTATO_FOOD_EFFECT;
+	public static Holder<MobEffect> STUFFED_PUMPKIN_FOOD_EFFECT;
+	public static Holder<MobEffect> SWEET_BERRY_CHEESECAKE_FOOD_EFFECT;
+	public static Holder<MobEffect> SWEET_BERRY_COOKIE_FOOD_EFFECT;
+	public static Holder<MobEffect> TOMATO_FOOD_EFFECT;
+	public static Holder<MobEffect> TOMATO_SAUCE_FOOD_EFFECT;
+	public static Holder<MobEffect> VEGETABLE_NOODLES_FOOD_EFFECT;
+	public static Holder<MobEffect> VEGETABLE_SOUP_FOOD_EFFECT;
 
 	@Override
 	public void onInitialize() {
@@ -120,11 +120,11 @@ public class FoodOverhaulXFarmersDelight implements ModInitializer {
 	static {
 		Optional<ModContainer> optionalModContainer = FabricLoader.getInstance().getModContainer(MOD_ID);
 		if (optionalModContainer.isPresent()) {
-			registerBuiltinResourcePack(identifier("food_overhaul_vanilla_items"), optionalModContainer.get(), Text.translatable("foodoverhauleffects.builtin_resource_packs.food_overhaul_vanilla_items"), ResourcePackActivationType.DEFAULT_ENABLED);
+			registerBuiltinResourcePack(identifier("food_overhaul_vanilla_items"), optionalModContainer.get(), Component.translatable("foodoverhauleffects.builtin_resource_packs.food_overhaul_vanilla_items"), ResourcePackActivationType.DEFAULT_ENABLED);
 		}
 	}
 
 	public static Identifier identifier(String path) {
-		return Identifier.of(MOD_ID, path);
+		return Identifier.fromNamespaceAndPath(MOD_ID, path);
 	}
 }

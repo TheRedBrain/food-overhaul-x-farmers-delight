@@ -26,7 +26,7 @@
 	],
 	"depends": {
 		"fabricloader": ">=${loader_version}",
-		"minecraft": "${minecraft_version}",
+		"minecraft": "~${minecraft_version}",
 		"fabric-api": "*",
 		"foodoverhaul": ">=${food_overhaul_version}"
 	},
@@ -35,7 +35,6 @@
 		"manaattributes": "*",
 		"overhauleddamage": "*",
 		"staminaattributes": "*",
-		"foodeffecttooltips": "*",
-		"default_components": "*"
+		"foodeffecttooltips": "*"
 	}
 }
