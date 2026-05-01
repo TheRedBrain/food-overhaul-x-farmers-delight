@@ -93,8 +93,15 @@ dependencies {
 	implementation "maven.modrinth:food-overhaul:${project.food_overhaul_version}"
 //	implementation(files("libs/food-overhaul-${project.food_overhaul_version}.jar"))
 
+	// Food Overhaul Vanilla Foods
+	implementation "maven.modrinth:food-overhaul-vanilla-foods:${project.food_overhaul_vanilla_foods_version}"
+//	implementation(files("libs/food-overhaul-vanilla-foods-${project.food_overhaul_vanilla_foods_version}.jar"))
+
 	// Resource Bar API
 	implementation "maven.modrinth:resource-bar-api:${project.resource_bar_api_version}"
+
+	// Farmers Delight Refabricated
+	implementation "maven.modrinth:farmers-delight-refabricated:${project.farmers_delight_refabricated_version}"
 
 //	// Farmers Delight Refabricated
 //	implementation("vectorwing:FarmersDelight:${project.farmers_delight_refabricated_version}") {
