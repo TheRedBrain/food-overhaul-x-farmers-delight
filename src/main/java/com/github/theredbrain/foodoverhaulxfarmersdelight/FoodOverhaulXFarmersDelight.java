@@ -51,8 +51,8 @@ public class FoodOverhaulXFarmersDelight implements ModInitializer {
 
 	public static Holder<MobEffect> APPLE_CIDER_FOOD_EFFECT;
 	public static Holder<MobEffect> APPLE_PIE_FOOD_EFFECT;
-	public static Holder<MobEffect> BEACON_AND_EGGS_FOOD_EFFECT;
-	public static Holder<MobEffect> BEACON_SANDWICH_FOOD_EFFECT;
+	public static Holder<MobEffect> BACON_AND_EGGS_FOOD_EFFECT;
+	public static Holder<MobEffect> BACON_SANDWICH_FOOD_EFFECT;
 	public static Holder<MobEffect> BAKED_COD_STEW_FOOD_EFFECT;
 	public static Holder<MobEffect> BARBECUE_STICK_FOOD_EFFECT;
 	public static Holder<MobEffect> BEEF_STEW_FOOD_EFFECT;

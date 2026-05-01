@@ -12,8 +12,8 @@ import net.minecraft.world.entity.ai.attributes.Attributes;
 public class StatusEffectsRegistry {
 	public static final MobEffect APPLE_CIDER_FOOD_EFFECT = new FoodStatusEffect();
 	public static final MobEffect APPLE_PIE_FOOD_EFFECT = new FoodStatusEffect();
-	public static final MobEffect BEACON_AND_EGGS_FOOD_EFFECT = new FoodStatusEffect();
-	public static final MobEffect BEACON_SANDWICH_FOOD_EFFECT = new FoodStatusEffect();
+	public static final MobEffect BACON_AND_EGGS_FOOD_EFFECT = new FoodStatusEffect();
+	public static final MobEffect BACON_SANDWICH_FOOD_EFFECT = new FoodStatusEffect();
 	public static final MobEffect BAKED_COD_STEW_FOOD_EFFECT = new FoodStatusEffect();
 	public static final MobEffect BARBECUE_STICK_FOOD_EFFECT = new FoodStatusEffect();
 	public static final MobEffect BEEF_STEW_FOOD_EFFECT = new FoodStatusEffect();
@@ -78,10 +78,10 @@ public class StatusEffectsRegistry {
 		APPLE_PIE_FOOD_EFFECT
 				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.baked_potato_food_effect"), 10.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
-		BEACON_AND_EGGS_FOOD_EFFECT
+		BACON_AND_EGGS_FOOD_EFFECT
 				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.beef_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
-		BEACON_SANDWICH_FOOD_EFFECT
+		BACON_SANDWICH_FOOD_EFFECT
 				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.beetroot_food_effect"), 1.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		BAKED_COD_STEW_FOOD_EFFECT
@@ -252,8 +252,8 @@ public class StatusEffectsRegistry {
 		// --- Registration ---
 		FoodOverhaulXFarmersDelight.APPLE_CIDER_FOOD_EFFECT = register("apple_cider_food_effect", APPLE_CIDER_FOOD_EFFECT);
 		FoodOverhaulXFarmersDelight.APPLE_PIE_FOOD_EFFECT = register("apple_pie_food_effect", APPLE_PIE_FOOD_EFFECT);
-		FoodOverhaulXFarmersDelight.BEACON_AND_EGGS_FOOD_EFFECT = register("bacon_and_eggs_food_effect", BEACON_AND_EGGS_FOOD_EFFECT);
-		FoodOverhaulXFarmersDelight.BEACON_SANDWICH_FOOD_EFFECT = register("bacon_sandwich_food_effect", BEACON_SANDWICH_FOOD_EFFECT);
+		FoodOverhaulXFarmersDelight.BACON_AND_EGGS_FOOD_EFFECT = register("bacon_and_eggs_food_effect", BACON_AND_EGGS_FOOD_EFFECT);
+		FoodOverhaulXFarmersDelight.BACON_SANDWICH_FOOD_EFFECT = register("bacon_sandwich_food_effect", BACON_SANDWICH_FOOD_EFFECT);
 		FoodOverhaulXFarmersDelight.BAKED_COD_STEW_FOOD_EFFECT = register("baked_cod_stew_food_effect", BAKED_COD_STEW_FOOD_EFFECT);
 		FoodOverhaulXFarmersDelight.BARBECUE_STICK_FOOD_EFFECT = register("barbecue_stick_food_effect", BARBECUE_STICK_FOOD_EFFECT);
 		FoodOverhaulXFarmersDelight.BEEF_STEW_FOOD_EFFECT = register("beef_stew_food_effect", BEEF_STEW_FOOD_EFFECT);

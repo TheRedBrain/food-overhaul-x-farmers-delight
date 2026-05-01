@@ -15,11 +15,11 @@ public class OverhauledDamageCompat {
 				.addAttributeModifier(ManaAttributes.MAX_MANA, FoodOverhaulXFarmersDelight.identifier("effect.apple_pie_food_effect"), 7.0F, AttributeModifier.Operation.ADD_VALUE)
 				.addAttributeModifier(ManaAttributes.MANA_REGENERATION, FoodOverhaulXFarmersDelight.identifier("effect.apple_pie_food_effect"), 1.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
-		StatusEffectsRegistry.BEACON_AND_EGGS_FOOD_EFFECT
+		StatusEffectsRegistry.BACON_AND_EGGS_FOOD_EFFECT
 				.addAttributeModifier(ManaAttributes.MAX_MANA, FoodOverhaulXFarmersDelight.identifier("effect.bacon_and_eggs_food_effect"), 2.0F, AttributeModifier.Operation.ADD_VALUE)
 				.addAttributeModifier(ManaAttributes.MANA_REGENERATION, FoodOverhaulXFarmersDelight.identifier("effect.bacon_and_eggs_food_effect"), 2.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
-		StatusEffectsRegistry.BEACON_SANDWICH_FOOD_EFFECT
+		StatusEffectsRegistry.BACON_SANDWICH_FOOD_EFFECT
 				.addAttributeModifier(ManaAttributes.MAX_MANA, FoodOverhaulXFarmersDelight.identifier("effect.bacon_sandwich_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
 				.addAttributeModifier(ManaAttributes.MANA_REGENERATION, FoodOverhaulXFarmersDelight.identifier("effect.bacon_sandwich_food_effect"), 2.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
