@@ -21,8 +21,6 @@ import org.slf4j.LoggerFactory;
 
 import java.util.Optional;
 
-import static net.fabricmc.fabric.api.resource.ResourceManagerHelper.registerBuiltinResourcePack;
-
 public class FoodOverhaulXFarmersDelight implements ModInitializer {
 	public static final String MOD_ID = "foodoverhaulxfarmersdelight";
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
@@ -69,6 +67,7 @@ public class FoodOverhaulXFarmersDelight implements ModInitializer {
 	public static Holder<MobEffect> FRIED_EGG_FOOD_EFFECT;
 	public static Holder<MobEffect> FRIED_RICE_FOOD_EFFECT;
 	public static Holder<MobEffect> FRUIT_SALAD_FOOD_EFFECT;
+	public static Holder<MobEffect> GLEAMING_SALAD_FOOD_EFFECT;
 	public static Holder<MobEffect> GLOW_BERRY_CUSTARD_FOOD_EFFECT;
 	public static Holder<MobEffect> GRILLED_SALMON_FOOD_EFFECT;
 	public static Holder<MobEffect> HAM_FOOD_EFFECT;
@@ -85,8 +84,10 @@ public class FoodOverhaulXFarmersDelight implements ModInitializer {
 	public static Holder<MobEffect> NETHER_SALAD_FOOD_EFFECT;
 	public static Holder<MobEffect> NOODLE_SOUP_FOOD_EFFECT;
 	public static Holder<MobEffect> ONION_FOOD_EFFECT;
+	public static Holder<MobEffect> ONION_SOUP_FOOD_EFFECT;
 	public static Holder<MobEffect> PASTA_WITH_MEATBALLS_FOOD_EFFECT;
 	public static Holder<MobEffect> PASTA_WITH_MUTTON_CHOP_FOOD_EFFECT;
+	public static Holder<MobEffect> PIE_CRUST_FOOD_EFFECT;
 	public static Holder<MobEffect> PUMPKIN_SLICE_FOOD_EFFECT;
 	public static Holder<MobEffect> PUMPKIN_SOUP_FOOD_EFFECT;
 	public static Holder<MobEffect> RATATOUILLE_FOOD_EFFECT;
@@ -106,6 +107,7 @@ public class FoodOverhaulXFarmersDelight implements ModInitializer {
 	public static Holder<MobEffect> TOMATO_SAUCE_FOOD_EFFECT;
 	public static Holder<MobEffect> VEGETABLE_NOODLES_FOOD_EFFECT;
 	public static Holder<MobEffect> VEGETABLE_SOUP_FOOD_EFFECT;
+	public static Holder<MobEffect> WHEAT_DOUGH_FOOD_EFFECT;
 
 	@Override
 	public void onInitialize() {

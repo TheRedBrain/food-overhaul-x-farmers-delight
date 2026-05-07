@@ -31,6 +31,7 @@ public class StatusEffectsRegistry {
 	public static final MobEffect FRIED_EGG_FOOD_EFFECT = new FoodStatusEffect();
 	public static final MobEffect FRIED_RICE_FOOD_EFFECT = new FoodStatusEffect();
 	public static final MobEffect FRUIT_SALAD_FOOD_EFFECT = new FoodStatusEffect();
+	public static final MobEffect GLEAMING_SALAD_FOOD_EFFECT = new FoodStatusEffect();
 	public static final MobEffect GLOW_BERRY_CUSTARD_FOOD_EFFECT = new FoodStatusEffect();
 	public static final MobEffect GRILLED_SALMON_FOOD_EFFECT = new FoodStatusEffect();
 	public static final MobEffect HAM_FOOD_EFFECT = new FoodStatusEffect();
@@ -47,8 +48,10 @@ public class StatusEffectsRegistry {
 	public static final MobEffect NETHER_SALAD_FOOD_EFFECT = new FoodStatusEffect();
 	public static final MobEffect NOODLE_SOUP_FOOD_EFFECT = new FoodStatusEffect();
 	public static final MobEffect ONION_FOOD_EFFECT = new FoodStatusEffect();
+	public static final MobEffect ONION_SOUP_FOOD_EFFECT = new FoodStatusEffect();
 	public static final MobEffect PASTA_WITH_MEATBALLS_FOOD_EFFECT = new FoodStatusEffect();
 	public static final MobEffect PASTA_WITH_MUTTON_CHOP_FOOD_EFFECT = new FoodStatusEffect();
+	public static final MobEffect PIE_CRUST_FOOD_EFFECT = new FoodStatusEffect();
 	public static final MobEffect PUMPKIN_SLICE_FOOD_EFFECT = new FoodStatusEffect();
 	public static final MobEffect PUMPKIN_SOUP_FOOD_EFFECT = new FoodStatusEffect();
 	public static final MobEffect RATATOUILLE_FOOD_EFFECT = new FoodStatusEffect();
@@ -68,6 +71,7 @@ public class StatusEffectsRegistry {
 	public static final MobEffect TOMATO_SAUCE_FOOD_EFFECT = new FoodStatusEffect();
 	public static final MobEffect VEGETABLE_NOODLES_FOOD_EFFECT = new FoodStatusEffect();
 	public static final MobEffect VEGETABLE_SOUP_FOOD_EFFECT = new FoodStatusEffect();
+	public static final MobEffect WHEAT_DOUGH_FOOD_EFFECT = new FoodStatusEffect();
 
 	public static void registerEffects() {
 
@@ -135,6 +139,9 @@ public class StatusEffectsRegistry {
 		FRUIT_SALAD_FOOD_EFFECT
 				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.cookie_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
+		GLEAMING_SALAD_FOOD_EFFECT
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.cookie_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+		;
 		GLOW_BERRY_CUSTARD_FOOD_EFFECT
 				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.dried_kelp_food_effect"), 1.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
@@ -183,10 +190,16 @@ public class StatusEffectsRegistry {
 		ONION_FOOD_EFFECT
 				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.suspicious_stew_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
+		ONION_SOUP_FOOD_EFFECT
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.suspicious_stew_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+		;
 		PASTA_WITH_MEATBALLS_FOOD_EFFECT
 				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.sweet_berries_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		PASTA_WITH_MUTTON_CHOP_FOOD_EFFECT
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+		;
+		PIE_CRUST_FOOD_EFFECT
 				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		PUMPKIN_SLICE_FOOD_EFFECT
@@ -246,6 +259,9 @@ public class StatusEffectsRegistry {
 		VEGETABLE_SOUP_FOOD_EFFECT
 				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
+		WHEAT_DOUGH_FOOD_EFFECT
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+		;
 		FoodOverhaulXFarmersDelight.addModdedAttributesToFoodEffects();
 		// endregion --- Attribute Modifiers ---
 //
@@ -271,6 +287,7 @@ public class StatusEffectsRegistry {
 		FoodOverhaulXFarmersDelight.FRIED_EGG_FOOD_EFFECT = register("fried_egg_food_effect", FRIED_EGG_FOOD_EFFECT);
 		FoodOverhaulXFarmersDelight.FRIED_RICE_FOOD_EFFECT = register("fried_rice_food_effect", FRIED_RICE_FOOD_EFFECT);
 		FoodOverhaulXFarmersDelight.FRUIT_SALAD_FOOD_EFFECT = register("fruit_salad_food_effect", FRUIT_SALAD_FOOD_EFFECT);
+		FoodOverhaulXFarmersDelight.GLEAMING_SALAD_FOOD_EFFECT = register("gleaming_salad_food_effect", GLEAMING_SALAD_FOOD_EFFECT);
 		FoodOverhaulXFarmersDelight.GLOW_BERRY_CUSTARD_FOOD_EFFECT = register("glow_berry_custard_food_effect", GLOW_BERRY_CUSTARD_FOOD_EFFECT);
 		FoodOverhaulXFarmersDelight.GRILLED_SALMON_FOOD_EFFECT = register("grilled_salmon_food_effect", GRILLED_SALMON_FOOD_EFFECT);
 		FoodOverhaulXFarmersDelight.HAM_FOOD_EFFECT = register("ham_food_effect", HAM_FOOD_EFFECT);
@@ -287,8 +304,10 @@ public class StatusEffectsRegistry {
 		FoodOverhaulXFarmersDelight.NETHER_SALAD_FOOD_EFFECT = register("nether_salad_food_effect", NETHER_SALAD_FOOD_EFFECT);
 		FoodOverhaulXFarmersDelight.NOODLE_SOUP_FOOD_EFFECT = register("noodle_soup_food_effect", NOODLE_SOUP_FOOD_EFFECT);
 		FoodOverhaulXFarmersDelight.ONION_FOOD_EFFECT = register("onion_food_effect", ONION_FOOD_EFFECT);
+		FoodOverhaulXFarmersDelight.ONION_SOUP_FOOD_EFFECT = register("onion_soup_food_effect", ONION_SOUP_FOOD_EFFECT);
 		FoodOverhaulXFarmersDelight.PASTA_WITH_MEATBALLS_FOOD_EFFECT = register("pasta_with_meatballs_food_effect", PASTA_WITH_MEATBALLS_FOOD_EFFECT);
 		FoodOverhaulXFarmersDelight.PASTA_WITH_MUTTON_CHOP_FOOD_EFFECT = register("pasta_with_mutton_chop_food_effect", PASTA_WITH_MUTTON_CHOP_FOOD_EFFECT);
+		FoodOverhaulXFarmersDelight.PIE_CRUST_FOOD_EFFECT = register("pie_crust_food_effect", PIE_CRUST_FOOD_EFFECT);
 		FoodOverhaulXFarmersDelight.PUMPKIN_SLICE_FOOD_EFFECT = register("pumpkin_slice_food_effect", PUMPKIN_SLICE_FOOD_EFFECT);
 		FoodOverhaulXFarmersDelight.PUMPKIN_SOUP_FOOD_EFFECT = register("pumpkin_soup_food_effect", PUMPKIN_SOUP_FOOD_EFFECT);
 		FoodOverhaulXFarmersDelight.RATATOUILLE_FOOD_EFFECT = register("ratatouille_food_effect", RATATOUILLE_FOOD_EFFECT);
@@ -308,6 +327,7 @@ public class StatusEffectsRegistry {
 		FoodOverhaulXFarmersDelight.TOMATO_SAUCE_FOOD_EFFECT = register("tomato_sauce_food_effect", TOMATO_SAUCE_FOOD_EFFECT);
 		FoodOverhaulXFarmersDelight.VEGETABLE_NOODLES_FOOD_EFFECT = register("vegetable_noodles_food_effect", VEGETABLE_NOODLES_FOOD_EFFECT);
 		FoodOverhaulXFarmersDelight.VEGETABLE_SOUP_FOOD_EFFECT = register("vegetable_soup_food_effect", VEGETABLE_SOUP_FOOD_EFFECT);
+		FoodOverhaulXFarmersDelight.WHEAT_DOUGH_FOOD_EFFECT = register("wheat_dough_food_effect", WHEAT_DOUGH_FOOD_EFFECT);
 
 	}
 

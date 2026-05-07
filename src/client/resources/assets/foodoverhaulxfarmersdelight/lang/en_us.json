@@ -36,6 +36,7 @@
 	"effect.foodoverhaulxfarmersdelight.fried_egg_food_effect": "Fried Egg",
 	"effect.foodoverhaulxfarmersdelight.fried_rice_food_effect": "Fried Rice",
 	"effect.foodoverhaulxfarmersdelight.fruit_salad_food_effect": "Fruit Salad",
+	"effect.foodoverhaulxfarmersdelight.gleaming_salad_food_effect": "Gleaming Salad",
 	"effect.foodoverhaulxfarmersdelight.glow_berry_custard_food_effect": "Glow Berry Custard",
 	"effect.foodoverhaulxfarmersdelight.grilled_salmon_food_effect": "Grilled Salmon",
 	"effect.foodoverhaulxfarmersdelight.ham_food_effect": "Ham",
@@ -52,8 +53,10 @@
 	"effect.foodoverhaulxfarmersdelight.nether_salad_food_effect": "Nether Salad",
 	"effect.foodoverhaulxfarmersdelight.noodle_soup_food_effect": "Noodle Soup",
 	"effect.foodoverhaulxfarmersdelight.onion_food_effect": "Onion",
+	"effect.foodoverhaulxfarmersdelight.onion_soup_food_effect": "Onion Soup",
 	"effect.foodoverhaulxfarmersdelight.pasta_with_meatballs_food_effect": "Pasta with Meatballs",
 	"effect.foodoverhaulxfarmersdelight.pasta_with_mutton_chop_food_effect": "Pasta with Mutton Chop",
+	"effect.foodoverhaulxfarmersdelight.pie_crust_food_effect": "Pie Crust",
 	"effect.foodoverhaulxfarmersdelight.pumpkin_slice_food_effect": "Pumpkin Slice",
 	"effect.foodoverhaulxfarmersdelight.pumpkin_soup_food_effect": "Pumpkin Soup",
 	"effect.foodoverhaulxfarmersdelight.ratatouille_food_effect": "Ratatouille",
@@ -73,7 +76,8 @@
 	"effect.foodoverhaulxfarmersdelight.tomato_sauce_food_effect": "Tomato Sauce",
 	"effect.foodoverhaulxfarmersdelight.vegetable_noodles_food_effect": "Vegetable Noodles",
 	"effect.foodoverhaulxfarmersdelight.vegetable_soup_food_effect": "Vegetable Soup",
-	
+	"effect.foodoverhaulxfarmersdelight.wheat_dough_food_effect": "Wheat Doug",
+
 	"foodoverhaulxfarmersdelight.server": "Server Side Settings",
 
 	"foodoverhaulxfarmersdelight.server.enable_health_regeneration_overhaul_compatibility": "Enable Health Regeneration Overhaul Compat",
