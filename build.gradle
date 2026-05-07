@@ -29,24 +29,10 @@ repositories {
 		url = "https://maven.fzzyhmstrs.me/"
 	}
 
-	// Farmers Delight Refabricated
-//	maven {
-//		name = "Greenhouse Maven"
-//		url = 'https://maven.greenhouse.lgbt/releases/'
-//	}
-//	maven { url "https://mvn.devos.one/releases/" } // Porting Lib
-//	maven {
-//		url "https://maven.jamieswhiteshirt.com/libs-release" // Reach Entity Attributes (Required by Porting Lib)
-//		content {
-//			includeGroup "com.jamieswhiteshirt"
-//		}
-//	}
-//	maven {
-//		url "https://jitpack.io/" // Fabric ASM
-//		content {
-//			excludeGroup "io.github.fabricators_of_create"
-//		}
-//	}
+	flatDir {
+		dirs("libs")
+	}
+
 }
 
 loom {
@@ -82,8 +68,8 @@ dependencies {
 	implementation "maven.modrinth:stamina-attributes:${project.stamina_attributes_version}"
 //	implementation(files("libs/stamina-attributes-${project.stamina_attributes_version}.jar"))
 
-	// Overhauled Damage // TODO re-enable
-//	implementation "maven.modrinth:overhauled-damage:${project.overhauled_damage_version}"
+	// Overhauled Damage
+	implementation "maven.modrinth:overhauled-damage:${project.overhauled_damage_version}"
 //	implementation(files("libs/overhauled-damage-${project.overhauled_damage_version}.jar"))
 
 	// Health Regeneration Overhaul
@@ -102,14 +88,6 @@ dependencies {
 
 	// Farmers Delight Refabricated
 	implementation "maven.modrinth:farmers-delight-refabricated:${project.farmers_delight_refabricated_version}"
-
-//	// Farmers Delight Refabricated
-//	implementation("vectorwing:FarmersDelight:${project.farmers_delight_refabricated_version}") {
-//		exclude(group: "net.fabricmc")
-////		 exclude(group: "io.github.fabricators-of-create")
-//		// If you want to exclude Porting Lib to instead provide your own version of Porting Lib, uncomment the above line..
-//	}
-//	implementation "maven.modrinth:farmers-delight-refabricated:${project.farmers_delight_refabricated_version}"
 
 }
 
