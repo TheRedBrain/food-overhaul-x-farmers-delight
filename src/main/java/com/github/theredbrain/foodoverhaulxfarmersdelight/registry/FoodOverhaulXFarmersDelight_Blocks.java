@@ -31,7 +31,7 @@ import net.minecraft.world.level.material.PushReaction;
 
 import java.util.List;
 
-public class BlockRegistry {
+public class FoodOverhaulXFarmersDelight_Blocks {
 
 	public static ResourceKey<Block> OVERHAULED_APPLE_PIE_BLOCK_KEY = ResourceKey.create(Registries.BLOCK, FoodOverhaulXFarmersDelight.identifier("overhauled_apple_pie"));
 	public static ResourceKey<Item> OVERHAULED_APPLE_PIE_ITEM_KEY = ResourceKey.create(Registries.ITEM, FoodOverhaulXFarmersDelight.identifier("overhauled_apple_pie"));

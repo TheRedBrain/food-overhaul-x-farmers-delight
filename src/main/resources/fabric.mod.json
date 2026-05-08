@@ -22,6 +22,11 @@
 		]
 	},
 	"mixins": [],
+	"custom": {
+		"fzzy_config": [
+			"foodoverhaulxfarmersdelight"
+		]
+	},
 	"depends": {
 		"fabricloader": ">=${loader_version}",
 		"minecraft": "~${minecraft_version}",

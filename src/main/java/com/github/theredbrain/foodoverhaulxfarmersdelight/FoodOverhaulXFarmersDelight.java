@@ -5,10 +5,10 @@ import com.github.theredbrain.foodoverhaulxfarmersdelight.compat.ManaAttributesC
 import com.github.theredbrain.foodoverhaulxfarmersdelight.compat.OverhauledDamageCompat;
 import com.github.theredbrain.foodoverhaulxfarmersdelight.compat.StaminaAttributesCompat;
 import com.github.theredbrain.foodoverhaulxfarmersdelight.config.ServerConfig;
-import com.github.theredbrain.foodoverhaulxfarmersdelight.registry.BlockRegistry;
+import com.github.theredbrain.foodoverhaulxfarmersdelight.registry.FoodOverhaulXFarmersDelight_Blocks;
+import com.github.theredbrain.foodoverhaulxfarmersdelight.registry.FoodOverhaulXFarmersDelight_Configs;
 import com.github.theredbrain.foodoverhaulxfarmersdelight.registry.FoodOverhaulXFarmersDelight_StatusEffects;
 import com.github.theredbrain.foodoverhaulxfarmersdelight.registry.ModifyDataComponentHelper;
-import me.fzzyhmstrs.fzzy_config.api.ConfigApiJava;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.loader.api.FabricLoader;
 import net.fabricmc.loader.api.ModContainer;
@@ -21,7 +21,6 @@ import java.util.Optional;
 public class FoodOverhaulXFarmersDelight implements ModInitializer {
 	public static final String MOD_ID = "foodoverhaulxfarmersdelight";
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
-	public static ServerConfig SERVER_CONFIG;
 
 	public static final boolean isHealthRegenerationOverhaulLoaded = FabricLoader.getInstance().isModLoaded("healthregenerationoverhaul");
 	public static final boolean isManaAttributesLoaded = FabricLoader.getInstance().isModLoaded("manaattributes");
@@ -29,16 +28,17 @@ public class FoodOverhaulXFarmersDelight implements ModInitializer {
 	public static final boolean isStaminaAttributesLoaded = FabricLoader.getInstance().isModLoaded("staminaattributes");
 
 	public static void addModdedAttributesToFoodEffects() {
-		if (isHealthRegenerationOverhaulLoaded && SERVER_CONFIG.enable_health_regeneration_overhaul_compatibility.get()) {
+		ServerConfig serverConfig = FoodOverhaulXFarmersDelight_Configs.SERVER_CONFIG;
+		if (isHealthRegenerationOverhaulLoaded && serverConfig.enable_health_regeneration_overhaul_compatibility.get()) {
 			HealthRegenerationOverhaulCompat.addAttributes();
 		}
-		if (isManaAttributesLoaded && SERVER_CONFIG.enable_mana_attributes_compatibility.get()) {
+		if (isManaAttributesLoaded && serverConfig.enable_mana_attributes_compatibility.get()) {
 			ManaAttributesCompat.addAttributes();
 		}
-		if (isOverhauledDamageLoaded && SERVER_CONFIG.enable_overhauled_damage_compatibility.get()) {
+		if (isOverhauledDamageLoaded && serverConfig.enable_overhauled_damage_compatibility.get()) {
 			OverhauledDamageCompat.addAttributes();
 		}
-		if (isStaminaAttributesLoaded && SERVER_CONFIG.enable_stamina_attributes_compatibility.get()) {
+		if (isStaminaAttributesLoaded && serverConfig.enable_stamina_attributes_compatibility.get()) {
 			StaminaAttributesCompat.addAttributes();
 		}
 	}
@@ -46,9 +46,9 @@ public class FoodOverhaulXFarmersDelight implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		LOGGER.info("Delightfully overhauled Food!");
-		SERVER_CONFIG = ConfigApiJava.registerAndLoadConfig(ServerConfig::new);
 
-		BlockRegistry.bootstrap();
+		FoodOverhaulXFarmersDelight_Blocks.bootstrap();
+		FoodOverhaulXFarmersDelight_Configs.bootstrap();
 		FoodOverhaulXFarmersDelight_StatusEffects.bootstrap();
 
 		ModifyDataComponentHelper.init();
