@@ -4,9 +4,9 @@ import com.github.theredbrain.foodoverhaul.FoodOverhaul;
 import com.github.theredbrain.foodoverhaul.block.OverhauledPieBlock;
 import com.github.theredbrain.foodoverhaul.block.entity.FoodBlockEntity;
 import com.github.theredbrain.foodoverhaul.component.type.FoodBlockDataComponent;
-import com.github.theredbrain.foodoverhaul.registry.EntityRegistry;
 import com.github.theredbrain.foodoverhaul.registry.FoodOverhaulDataComponents;
-import com.github.theredbrain.foodoverhaulvanillafoods.registry.FoodOverhaulVanillaFoods_StatusEffects;
+import com.github.theredbrain.foodoverhaul.registry.FoodOverhaulEntities;
+import com.github.theredbrain.foodoverhaulvanillafoods.registry.FoodOverhaulVanillaFoodsStatusEffects;
 import com.github.theredbrain.foodoverhaulxfarmersdelight.FoodOverhaulXFarmersDelight;
 import com.github.theredbrain.foodoverhaulxfarmersdelight.block.OverhauledGlazedHamBlock;
 import com.github.theredbrain.foodoverhaulxfarmersdelight.block.OverhauledGleamingSaladBlock;
@@ -53,7 +53,7 @@ public class FoodOverhaulXFarmersDelightBlocks {
 			0,
 			false
 	);
-	public static Block OVERHAULED_APPLE_PIE = registerBlockWithFoodBlockDataAndBlockEntity(OVERHAULED_APPLE_PIE_FOOD_BLOCK_DATA, OVERHAULED_APPLE_PIE_BLOCK_KEY, OVERHAULED_APPLE_PIE_ITEM_KEY, EntityRegistry.FOOD_BLOCK_ENTITY, new OverhauledPieBlock(BlockBehaviour.Properties.of().setId(OVERHAULED_APPLE_PIE_BLOCK_KEY).forceSolidOn().strength(0.5F).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY)), List.of(FoodOverhaul.CREATIVE_MODE_TAB_KEY));
+	public static Block OVERHAULED_APPLE_PIE = registerBlockWithFoodBlockDataAndBlockEntity(OVERHAULED_APPLE_PIE_FOOD_BLOCK_DATA, OVERHAULED_APPLE_PIE_BLOCK_KEY, OVERHAULED_APPLE_PIE_ITEM_KEY, FoodOverhaulEntities.FOOD_BLOCK_ENTITY, new OverhauledPieBlock(BlockBehaviour.Properties.of().setId(OVERHAULED_APPLE_PIE_BLOCK_KEY).forceSolidOn().strength(0.5F).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY)), List.of(FoodOverhaul.CREATIVE_MODE_TAB_KEY));
 
 	public static ResourceKey<Block> OVERHAULED_CHOCOLATE_PIE_BLOCK_KEY = ResourceKey.create(Registries.BLOCK, FoodOverhaulXFarmersDelight.identifier("overhauled_chocolate_pie"));
 	public static ResourceKey<Item> OVERHAULED_CHOCOLATE_PIE_ITEM_KEY = ResourceKey.create(Registries.ITEM, FoodOverhaulXFarmersDelight.identifier("overhauled_chocolate_pie"));
@@ -75,7 +75,7 @@ public class FoodOverhaulXFarmersDelightBlocks {
 			0,
 			false
 	);
-	public static Block OVERHAULED_CHOCOLATE_PIE = registerBlockWithFoodBlockDataAndBlockEntity(OVERHAULED_CHOCOLATE_PIE_FOOD_BLOCK_DATA, OVERHAULED_CHOCOLATE_PIE_BLOCK_KEY, OVERHAULED_CHOCOLATE_PIE_ITEM_KEY, EntityRegistry.FOOD_BLOCK_ENTITY, new OverhauledPieBlock(BlockBehaviour.Properties.of().setId(OVERHAULED_CHOCOLATE_PIE_BLOCK_KEY).forceSolidOn().strength(0.5F).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY)), List.of(FoodOverhaul.CREATIVE_MODE_TAB_KEY));
+	public static Block OVERHAULED_CHOCOLATE_PIE = registerBlockWithFoodBlockDataAndBlockEntity(OVERHAULED_CHOCOLATE_PIE_FOOD_BLOCK_DATA, OVERHAULED_CHOCOLATE_PIE_BLOCK_KEY, OVERHAULED_CHOCOLATE_PIE_ITEM_KEY, FoodOverhaulEntities.FOOD_BLOCK_ENTITY, new OverhauledPieBlock(BlockBehaviour.Properties.of().setId(OVERHAULED_CHOCOLATE_PIE_BLOCK_KEY).forceSolidOn().strength(0.5F).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY)), List.of(FoodOverhaul.CREATIVE_MODE_TAB_KEY));
 
 	public static ResourceKey<Block> OVERHAULED_GLEAMING_SALAD_BLOCK_KEY = ResourceKey.create(Registries.BLOCK, FoodOverhaulXFarmersDelight.identifier("overhauled_gleaming_salad"));
 	public static ResourceKey<Item> OVERHAULED_GLEAMING_SALAD_ITEM_KEY = ResourceKey.create(Registries.ITEM, FoodOverhaulXFarmersDelight.identifier("overhauled_gleaming_salad"));
@@ -105,7 +105,7 @@ public class FoodOverhaulXFarmersDelightBlocks {
 			0,
 			false
 	);
-	public static Block OVERHAULED_GLEAMING_SALAD = registerBlockWithFoodBlockDataAndBlockEntity(OVERHAULED_GLEAMING_SALAD_FOOD_BLOCK_DATA, OVERHAULED_GLEAMING_SALAD_BLOCK_KEY, OVERHAULED_GLEAMING_SALAD_ITEM_KEY, EntityRegistry.FOOD_BLOCK_ENTITY, new OverhauledGleamingSaladBlock(BlockBehaviour.Properties.of().setId(OVERHAULED_GLEAMING_SALAD_BLOCK_KEY).forceSolidOn().strength(0.5F).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY)), List.of(FoodOverhaul.CREATIVE_MODE_TAB_KEY));
+	public static Block OVERHAULED_GLEAMING_SALAD = registerBlockWithFoodBlockDataAndBlockEntity(OVERHAULED_GLEAMING_SALAD_FOOD_BLOCK_DATA, OVERHAULED_GLEAMING_SALAD_BLOCK_KEY, OVERHAULED_GLEAMING_SALAD_ITEM_KEY, FoodOverhaulEntities.FOOD_BLOCK_ENTITY, new OverhauledGleamingSaladBlock(BlockBehaviour.Properties.of().setId(OVERHAULED_GLEAMING_SALAD_BLOCK_KEY).forceSolidOn().strength(0.5F).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY)), List.of(FoodOverhaul.CREATIVE_MODE_TAB_KEY));
 
 	public static ResourceKey<Block> OVERHAULED_HONEY_GLAZED_HAM_BLOCK_KEY = ResourceKey.create(Registries.BLOCK, FoodOverhaulXFarmersDelight.identifier("overhauled_honey_glazed_ham"));
 	public static ResourceKey<Item> OVERHAULED_HONEY_GLAZED_HAM_ITEM_KEY = ResourceKey.create(Registries.ITEM, FoodOverhaulXFarmersDelight.identifier("overhauled_honey_glazed_ham"));
@@ -127,14 +127,14 @@ public class FoodOverhaulXFarmersDelightBlocks {
 			0,
 			false
 	);
-	public static Block OVERHAULED_HONEY_GLAZED_HAM = registerBlockWithFoodBlockDataAndBlockEntity(OVERHAULED_HONEY_GLAZED_HAM_FOOD_BLOCK_DATA, OVERHAULED_HONEY_GLAZED_HAM_BLOCK_KEY, OVERHAULED_HONEY_GLAZED_HAM_ITEM_KEY, EntityRegistry.FOOD_BLOCK_ENTITY, new OverhauledGlazedHamBlock(BlockBehaviour.Properties.of().setId(OVERHAULED_HONEY_GLAZED_HAM_BLOCK_KEY).forceSolidOn().strength(0.5F).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY)), List.of(FoodOverhaul.CREATIVE_MODE_TAB_KEY));
+	public static Block OVERHAULED_HONEY_GLAZED_HAM = registerBlockWithFoodBlockDataAndBlockEntity(OVERHAULED_HONEY_GLAZED_HAM_FOOD_BLOCK_DATA, OVERHAULED_HONEY_GLAZED_HAM_BLOCK_KEY, OVERHAULED_HONEY_GLAZED_HAM_ITEM_KEY, FoodOverhaulEntities.FOOD_BLOCK_ENTITY, new OverhauledGlazedHamBlock(BlockBehaviour.Properties.of().setId(OVERHAULED_HONEY_GLAZED_HAM_BLOCK_KEY).forceSolidOn().strength(0.5F).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY)), List.of(FoodOverhaul.CREATIVE_MODE_TAB_KEY));
 
 	public static ResourceKey<Block> OVERHAULED_PUMPKIN_PIE_BLOCK_KEY = ResourceKey.create(Registries.BLOCK, FoodOverhaulXFarmersDelight.identifier("overhauled_pumpkin_pie"));
 	public static ResourceKey<Item> OVERHAULED_PUMPKIN_PIE_ITEM_KEY = ResourceKey.create(Registries.ITEM, FoodOverhaulXFarmersDelight.identifier("overhauled_pumpkin_pie"));
 	public static FoodBlockEntity.FoodBlockData OVERHAULED_PUMPKIN_PIE_FOOD_BLOCK_DATA = new FoodBlockEntity.FoodBlockData(
 			List.of(
 					new MobEffectInstance(
-							FoodOverhaulVanillaFoods_StatusEffects.PUMPKIN_PIE_FOOD_EFFECT,
+							FoodOverhaulVanillaFoodsStatusEffects.PUMPKIN_PIE_FOOD_EFFECT,
 							30000,
 							0,
 							false,
@@ -149,7 +149,7 @@ public class FoodOverhaulXFarmersDelightBlocks {
 			0,
 			false
 	);
-	public static Block OVERHAULED_PUMPKIN_PIE = registerBlockWithFoodBlockDataAndBlockEntity(OVERHAULED_PUMPKIN_PIE_FOOD_BLOCK_DATA, OVERHAULED_PUMPKIN_PIE_BLOCK_KEY, OVERHAULED_PUMPKIN_PIE_ITEM_KEY, EntityRegistry.FOOD_BLOCK_ENTITY, new OverhauledPieBlock(BlockBehaviour.Properties.of().setId(OVERHAULED_PUMPKIN_PIE_BLOCK_KEY).forceSolidOn().strength(0.5F).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY)), List.of(FoodOverhaul.CREATIVE_MODE_TAB_KEY));
+	public static Block OVERHAULED_PUMPKIN_PIE = registerBlockWithFoodBlockDataAndBlockEntity(OVERHAULED_PUMPKIN_PIE_FOOD_BLOCK_DATA, OVERHAULED_PUMPKIN_PIE_BLOCK_KEY, OVERHAULED_PUMPKIN_PIE_ITEM_KEY, FoodOverhaulEntities.FOOD_BLOCK_ENTITY, new OverhauledPieBlock(BlockBehaviour.Properties.of().setId(OVERHAULED_PUMPKIN_PIE_BLOCK_KEY).forceSolidOn().strength(0.5F).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY)), List.of(FoodOverhaul.CREATIVE_MODE_TAB_KEY));
 
 	public static ResourceKey<Block> OVERHAULED_ROAST_CHICKEN_BLOCK_KEY = ResourceKey.create(Registries.BLOCK, FoodOverhaulXFarmersDelight.identifier("overhauled_roast_chicken"));
 	public static ResourceKey<Item> OVERHAULED_ROAST_CHICKEN_ITEM_KEY = ResourceKey.create(Registries.ITEM, FoodOverhaulXFarmersDelight.identifier("overhauled_roast_chicken"));
@@ -171,7 +171,7 @@ public class FoodOverhaulXFarmersDelightBlocks {
 			0,
 			false
 	);
-	public static Block OVERHAULED_ROAST_CHICKEN = registerBlockWithFoodBlockDataAndBlockEntity(OVERHAULED_ROAST_CHICKEN_FOOD_BLOCK_DATA, OVERHAULED_ROAST_CHICKEN_BLOCK_KEY, OVERHAULED_ROAST_CHICKEN_ITEM_KEY, EntityRegistry.FOOD_BLOCK_ENTITY, new OverhauledRoastChickenBlock(BlockBehaviour.Properties.of().setId(OVERHAULED_ROAST_CHICKEN_BLOCK_KEY).forceSolidOn().strength(0.5F).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY)), List.of(FoodOverhaul.CREATIVE_MODE_TAB_KEY));
+	public static Block OVERHAULED_ROAST_CHICKEN = registerBlockWithFoodBlockDataAndBlockEntity(OVERHAULED_ROAST_CHICKEN_FOOD_BLOCK_DATA, OVERHAULED_ROAST_CHICKEN_BLOCK_KEY, OVERHAULED_ROAST_CHICKEN_ITEM_KEY, FoodOverhaulEntities.FOOD_BLOCK_ENTITY, new OverhauledRoastChickenBlock(BlockBehaviour.Properties.of().setId(OVERHAULED_ROAST_CHICKEN_BLOCK_KEY).forceSolidOn().strength(0.5F).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY)), List.of(FoodOverhaul.CREATIVE_MODE_TAB_KEY));
 
 	public static ResourceKey<Block> OVERHAULED_SHEPHERDS_PIE_BLOCK_KEY = ResourceKey.create(Registries.BLOCK, FoodOverhaulXFarmersDelight.identifier("overhauled_shepherds_pie"));
 	public static ResourceKey<Item> OVERHAULED_SHEPHERDS_PIE_ITEM_KEY = ResourceKey.create(Registries.ITEM, FoodOverhaulXFarmersDelight.identifier("overhauled_shepherds_pie"));
@@ -193,7 +193,7 @@ public class FoodOverhaulXFarmersDelightBlocks {
 			0,
 			false
 	);
-	public static Block OVERHAULED_SHEPHERDS_PIE = registerBlockWithFoodBlockDataAndBlockEntity(OVERHAULED_SHEPHERDS_PIE_FOOD_BLOCK_DATA, OVERHAULED_SHEPHERDS_PIE_BLOCK_KEY, OVERHAULED_SHEPHERDS_PIE_ITEM_KEY, EntityRegistry.FOOD_BLOCK_ENTITY, new OverhauledShepherdsPieBlock(BlockBehaviour.Properties.of().setId(OVERHAULED_SHEPHERDS_PIE_BLOCK_KEY).forceSolidOn().strength(0.5F).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY)), List.of(FoodOverhaul.CREATIVE_MODE_TAB_KEY));
+	public static Block OVERHAULED_SHEPHERDS_PIE = registerBlockWithFoodBlockDataAndBlockEntity(OVERHAULED_SHEPHERDS_PIE_FOOD_BLOCK_DATA, OVERHAULED_SHEPHERDS_PIE_BLOCK_KEY, OVERHAULED_SHEPHERDS_PIE_ITEM_KEY, FoodOverhaulEntities.FOOD_BLOCK_ENTITY, new OverhauledShepherdsPieBlock(BlockBehaviour.Properties.of().setId(OVERHAULED_SHEPHERDS_PIE_BLOCK_KEY).forceSolidOn().strength(0.5F).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY)), List.of(FoodOverhaul.CREATIVE_MODE_TAB_KEY));
 
 	public static ResourceKey<Block> OVERHAULED_STUFFED_PUMPKIN_BLOCK_KEY = ResourceKey.create(Registries.BLOCK, FoodOverhaulXFarmersDelight.identifier("overhauled_stuffed_pumpkin"));
 	public static ResourceKey<Item> OVERHAULED_STUFFED_PUMPKIN_ITEM_KEY = ResourceKey.create(Registries.ITEM, FoodOverhaulXFarmersDelight.identifier("overhauled_stuffed_pumpkin"));
@@ -215,7 +215,7 @@ public class FoodOverhaulXFarmersDelightBlocks {
 			0,
 			false
 	);
-	public static Block OVERHAULED_STUFFED_PUMPKIN = registerBlockWithFoodBlockDataAndBlockEntity(OVERHAULED_STUFFED_PUMPKIN_FOOD_BLOCK_DATA, OVERHAULED_STUFFED_PUMPKIN_BLOCK_KEY, OVERHAULED_STUFFED_PUMPKIN_ITEM_KEY, EntityRegistry.FOOD_BLOCK_ENTITY, new OverhauledStuffedPumpkinBlock(BlockBehaviour.Properties.of().setId(OVERHAULED_STUFFED_PUMPKIN_BLOCK_KEY).forceSolidOn().strength(0.5F).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY)), List.of(FoodOverhaul.CREATIVE_MODE_TAB_KEY));
+	public static Block OVERHAULED_STUFFED_PUMPKIN = registerBlockWithFoodBlockDataAndBlockEntity(OVERHAULED_STUFFED_PUMPKIN_FOOD_BLOCK_DATA, OVERHAULED_STUFFED_PUMPKIN_BLOCK_KEY, OVERHAULED_STUFFED_PUMPKIN_ITEM_KEY, FoodOverhaulEntities.FOOD_BLOCK_ENTITY, new OverhauledStuffedPumpkinBlock(BlockBehaviour.Properties.of().setId(OVERHAULED_STUFFED_PUMPKIN_BLOCK_KEY).forceSolidOn().strength(0.5F).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY)), List.of(FoodOverhaul.CREATIVE_MODE_TAB_KEY));
 
 	public static ResourceKey<Block> OVERHAULED_SWEET_BERRY_CHEESECAKE_BLOCK_KEY = ResourceKey.create(Registries.BLOCK, FoodOverhaulXFarmersDelight.identifier("overhauled_sweet_berry_cheesecake"));
 	public static ResourceKey<Item> OVERHAULED_SWEET_BERRY_CHEESECAKE_ITEM_KEY = ResourceKey.create(Registries.ITEM, FoodOverhaulXFarmersDelight.identifier("overhauled_sweet_berry_cheesecake"));
@@ -237,7 +237,7 @@ public class FoodOverhaulXFarmersDelightBlocks {
 			0,
 			false
 	);
-	public static Block OVERHAULED_SWEET_BERRY_CHEESECAKE = registerBlockWithFoodBlockDataAndBlockEntity(OVERHAULED_SWEET_BERRY_CHEESECAKE_FOOD_BLOCK_DATA, OVERHAULED_SWEET_BERRY_CHEESECAKE_BLOCK_KEY, OVERHAULED_SWEET_BERRY_CHEESECAKE_ITEM_KEY, EntityRegistry.FOOD_BLOCK_ENTITY, new OverhauledPieBlock(BlockBehaviour.Properties.of().setId(OVERHAULED_SWEET_BERRY_CHEESECAKE_BLOCK_KEY).forceSolidOn().strength(0.5F).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY)), List.of(FoodOverhaul.CREATIVE_MODE_TAB_KEY));
+	public static Block OVERHAULED_SWEET_BERRY_CHEESECAKE = registerBlockWithFoodBlockDataAndBlockEntity(OVERHAULED_SWEET_BERRY_CHEESECAKE_FOOD_BLOCK_DATA, OVERHAULED_SWEET_BERRY_CHEESECAKE_BLOCK_KEY, OVERHAULED_SWEET_BERRY_CHEESECAKE_ITEM_KEY, FoodOverhaulEntities.FOOD_BLOCK_ENTITY, new OverhauledPieBlock(BlockBehaviour.Properties.of().setId(OVERHAULED_SWEET_BERRY_CHEESECAKE_BLOCK_KEY).forceSolidOn().strength(0.5F).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY)), List.of(FoodOverhaul.CREATIVE_MODE_TAB_KEY));
 
 //	public static final Block OVERHAULED_RICE_ROLL_MEDLEY_BLOCK; // TODO
 

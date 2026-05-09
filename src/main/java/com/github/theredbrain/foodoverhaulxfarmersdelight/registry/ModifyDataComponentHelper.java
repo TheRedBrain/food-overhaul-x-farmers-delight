@@ -1,6 +1,6 @@
 package com.github.theredbrain.foodoverhaulxfarmersdelight.registry;
 
-import com.github.theredbrain.foodoverhaulvanillafoods.registry.FoodOverhaulVanillaFoods_StatusEffects;
+import com.github.theredbrain.foodoverhaulvanillafoods.registry.FoodOverhaulVanillaFoodsStatusEffects;
 import net.fabricmc.fabric.api.item.v1.DefaultItemComponentEvents;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.sounds.SoundEvents;
@@ -38,7 +38,7 @@ public class ModifyDataComponentHelper {
 					true
 			), ModItems.APPLE_PIE_SLICE.get());
 			applyDefaultOverhauledFoodComponents(context, new MobEffectInstance(
-					FoodOverhaulVanillaFoods_StatusEffects.PORKCHOP_FOOD_EFFECT,
+					FoodOverhaulVanillaFoodsStatusEffects.PORKCHOP_FOOD_EFFECT,
 					24000,
 					0,
 					false,
@@ -78,7 +78,7 @@ public class ModifyDataComponentHelper {
 					true
 			), ModItems.BARBECUE_STICK.get());
 			applyDefaultOverhauledFoodComponents(context, new MobEffectInstance(
-					FoodOverhaulVanillaFoods_StatusEffects.COOKED_BEEF_FOOD_EFFECT,
+					FoodOverhaulVanillaFoodsStatusEffects.COOKED_BEEF_FOOD_EFFECT,
 					24000,
 					0,
 					false,
@@ -126,7 +126,7 @@ public class ModifyDataComponentHelper {
 					true
 			), ModItems.CABBAGE_ROLLS.get());
 			applyDefaultOverhauledFoodComponents(context, new MobEffectInstance(
-					FoodOverhaulVanillaFoods_StatusEffects.CAKE_FOOD_EFFECT,
+					FoodOverhaulVanillaFoodsStatusEffects.CAKE_FOOD_EFFECT,
 					12000,
 					0,
 					false,
@@ -134,7 +134,7 @@ public class ModifyDataComponentHelper {
 					true
 			), ModItems.CAKE_SLICE.get());
 			applyDefaultOverhauledFoodComponents(context, new MobEffectInstance(
-					FoodOverhaulVanillaFoods_StatusEffects.CHICKEN_FOOD_EFFECT,
+					FoodOverhaulVanillaFoodsStatusEffects.CHICKEN_FOOD_EFFECT,
 					24000,
 					0,
 					false,
@@ -166,7 +166,7 @@ public class ModifyDataComponentHelper {
 					true
 			), ModItems.COD_ROLL.get());
 			applyDefaultOverhauledFoodComponents(context, new MobEffectInstance(
-					FoodOverhaulVanillaFoods_StatusEffects.COD_FOOD_EFFECT,
+					FoodOverhaulVanillaFoodsStatusEffects.COD_FOOD_EFFECT,
 					24000,
 					0,
 					false,
@@ -174,7 +174,7 @@ public class ModifyDataComponentHelper {
 					true
 			), ModItems.COD_SLICE.get());
 			applyDefaultOverhauledFoodComponents(context, new MobEffectInstance(
-					FoodOverhaulVanillaFoods_StatusEffects.COOKED_PORKCHOP_FOOD_EFFECT,
+					FoodOverhaulVanillaFoodsStatusEffects.COOKED_PORKCHOP_FOOD_EFFECT,
 					24000,
 					0,
 					false,
@@ -182,7 +182,7 @@ public class ModifyDataComponentHelper {
 					true
 			), ModItems.COOKED_BACON.get());
 			applyDefaultOverhauledFoodComponents(context, new MobEffectInstance(
-					FoodOverhaulVanillaFoods_StatusEffects.COOKED_CHICKEN_FOOD_EFFECT,
+					FoodOverhaulVanillaFoodsStatusEffects.COOKED_CHICKEN_FOOD_EFFECT,
 					24000,
 					0,
 					false,
@@ -190,7 +190,7 @@ public class ModifyDataComponentHelper {
 					true
 			), ModItems.COOKED_CHICKEN_CUTS.get());
 			applyDefaultOverhauledFoodComponents(context, new MobEffectInstance(
-					FoodOverhaulVanillaFoods_StatusEffects.COOKED_COD_FOOD_EFFECT,
+					FoodOverhaulVanillaFoodsStatusEffects.COOKED_COD_FOOD_EFFECT,
 					24000,
 					0,
 					false,
@@ -198,7 +198,7 @@ public class ModifyDataComponentHelper {
 					true
 			), ModItems.COOKED_COD_SLICE.get());
 			applyDefaultOverhauledFoodComponents(context, new MobEffectInstance(
-					FoodOverhaulVanillaFoods_StatusEffects.COOKED_MUTTON_FOOD_EFFECT,
+					FoodOverhaulVanillaFoodsStatusEffects.COOKED_MUTTON_FOOD_EFFECT,
 					24000,
 					0,
 					false,
@@ -214,7 +214,7 @@ public class ModifyDataComponentHelper {
 					true
 			), ModItems.COOKED_RICE.get());
 			applyDefaultOverhauledFoodComponents(context, new MobEffectInstance(
-					FoodOverhaulVanillaFoods_StatusEffects.COOKED_SALMON_FOOD_EFFECT,
+					FoodOverhaulVanillaFoodsStatusEffects.COOKED_SALMON_FOOD_EFFECT,
 					24000,
 					0,
 					false,
@@ -387,7 +387,7 @@ public class ModifyDataComponentHelper {
 					true
 			), ModItems.MELON_POPSICLE.get());
 			applyDefaultOverhauledFoodComponents(context, new MobEffectInstance(
-					FoodOverhaulVanillaFoods_StatusEffects.MILK_FOOD_EFFECT,
+					FoodOverhaulVanillaFoodsStatusEffects.MILK_FOOD_EFFECT,
 					12000,
 					0,
 					false,
@@ -395,7 +395,7 @@ public class ModifyDataComponentHelper {
 					true
 			), ModItems.MILK_BOTTLE.get());
 			applyDefaultOverhauledFoodComponents(context, new MobEffectInstance(
-					FoodOverhaulVanillaFoods_StatusEffects.BEEF_FOOD_EFFECT,
+					FoodOverhaulVanillaFoodsStatusEffects.BEEF_FOOD_EFFECT,
 					12000,
 					0,
 					false,
@@ -419,7 +419,7 @@ public class ModifyDataComponentHelper {
 					true
 			), ModItems.MUSHROOM_RICE.get());
 			applyDefaultOverhauledFoodComponents(context, new MobEffectInstance(
-					FoodOverhaulVanillaFoods_StatusEffects.MUTTON_FOOD_EFFECT,
+					FoodOverhaulVanillaFoodsStatusEffects.MUTTON_FOOD_EFFECT,
 					12000,
 					0,
 					false,
@@ -499,7 +499,7 @@ public class ModifyDataComponentHelper {
 					true
 			), ModItems.PUMPKIN_SLICE.get());
 			applyDefaultOverhauledFoodComponents(context, new MobEffectInstance(
-					FoodOverhaulVanillaFoods_StatusEffects.PUMPKIN_PIE_FOOD_EFFECT,
+					FoodOverhaulVanillaFoodsStatusEffects.PUMPKIN_PIE_FOOD_EFFECT,
 					30000,
 					0,
 					false,
@@ -555,7 +555,7 @@ public class ModifyDataComponentHelper {
 					true
 			), ModItems.SALMON_ROLL.get());
 			applyDefaultOverhauledFoodComponents(context, new MobEffectInstance(
-					FoodOverhaulVanillaFoods_StatusEffects.SALMON_FOOD_EFFECT,
+					FoodOverhaulVanillaFoodsStatusEffects.SALMON_FOOD_EFFECT,
 					12000,
 					0,
 					false,
