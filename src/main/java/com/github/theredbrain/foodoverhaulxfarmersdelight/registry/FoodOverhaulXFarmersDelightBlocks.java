@@ -31,14 +31,14 @@ import net.minecraft.world.level.material.PushReaction;
 
 import java.util.List;
 
-public class FoodOverhaulXFarmersDelight_Blocks {
+public class FoodOverhaulXFarmersDelightBlocks {
 
 	public static ResourceKey<Block> OVERHAULED_APPLE_PIE_BLOCK_KEY = ResourceKey.create(Registries.BLOCK, FoodOverhaulXFarmersDelight.identifier("overhauled_apple_pie"));
 	public static ResourceKey<Item> OVERHAULED_APPLE_PIE_ITEM_KEY = ResourceKey.create(Registries.ITEM, FoodOverhaulXFarmersDelight.identifier("overhauled_apple_pie"));
 	public static FoodBlockEntity.FoodBlockData OVERHAULED_APPLE_PIE_FOOD_BLOCK_DATA = new FoodBlockEntity.FoodBlockData(
 			List.of(
 					new MobEffectInstance(
-							FoodOverhaulXFarmersDelight_StatusEffects.APPLE_PIE_FOOD_EFFECT,
+							FoodOverhaulXFarmersDelightStatusEffects.APPLE_PIE_FOOD_EFFECT,
 							30000,
 							0,
 							false,
@@ -60,7 +60,7 @@ public class FoodOverhaulXFarmersDelight_Blocks {
 	public static FoodBlockEntity.FoodBlockData OVERHAULED_CHOCOLATE_PIE_FOOD_BLOCK_DATA = new FoodBlockEntity.FoodBlockData(
 			List.of(
 					new MobEffectInstance(
-							FoodOverhaulXFarmersDelight_StatusEffects.CHOCOLATE_PIE_FOOD_EFFECT,
+							FoodOverhaulXFarmersDelightStatusEffects.CHOCOLATE_PIE_FOOD_EFFECT,
 							30000,
 							0,
 							false,
@@ -82,7 +82,7 @@ public class FoodOverhaulXFarmersDelight_Blocks {
 	public static FoodBlockEntity.FoodBlockData OVERHAULED_GLEAMING_SALAD_FOOD_BLOCK_DATA = new FoodBlockEntity.FoodBlockData(
 			List.of(
 					new MobEffectInstance(
-							FoodOverhaulXFarmersDelight_StatusEffects.GLEAMING_SALAD_FOOD_EFFECT,
+							FoodOverhaulXFarmersDelightStatusEffects.GLEAMING_SALAD_FOOD_EFFECT,
 							30000,
 							0,
 							false,
@@ -112,7 +112,7 @@ public class FoodOverhaulXFarmersDelight_Blocks {
 	public static FoodBlockEntity.FoodBlockData OVERHAULED_HONEY_GLAZED_HAM_FOOD_BLOCK_DATA = new FoodBlockEntity.FoodBlockData(
 			List.of(
 					new MobEffectInstance(
-							FoodOverhaulXFarmersDelight_StatusEffects.HONEY_GLAZED_HAM_FOOD_EFFECT,
+							FoodOverhaulXFarmersDelightStatusEffects.HONEY_GLAZED_HAM_FOOD_EFFECT,
 							30000,
 							0,
 							false,
@@ -156,7 +156,7 @@ public class FoodOverhaulXFarmersDelight_Blocks {
 	public static FoodBlockEntity.FoodBlockData OVERHAULED_ROAST_CHICKEN_FOOD_BLOCK_DATA = new FoodBlockEntity.FoodBlockData(
 			List.of(
 					new MobEffectInstance(
-							FoodOverhaulXFarmersDelight_StatusEffects.ROAST_CHICKEN_FOOD_EFFECT,
+							FoodOverhaulXFarmersDelightStatusEffects.ROAST_CHICKEN_FOOD_EFFECT,
 							30000,
 							0,
 							false,
@@ -178,7 +178,7 @@ public class FoodOverhaulXFarmersDelight_Blocks {
 	public static FoodBlockEntity.FoodBlockData OVERHAULED_SHEPHERDS_PIE_FOOD_BLOCK_DATA = new FoodBlockEntity.FoodBlockData(
 			List.of(
 					new MobEffectInstance(
-							FoodOverhaulXFarmersDelight_StatusEffects.SHEPHERDS_PIE_FOOD_EFFECT,
+							FoodOverhaulXFarmersDelightStatusEffects.SHEPHERDS_PIE_FOOD_EFFECT,
 							30000,
 							0,
 							false,
@@ -200,7 +200,7 @@ public class FoodOverhaulXFarmersDelight_Blocks {
 	public static FoodBlockEntity.FoodBlockData OVERHAULED_STUFFED_PUMPKIN_FOOD_BLOCK_DATA = new FoodBlockEntity.FoodBlockData(
 			List.of(
 					new MobEffectInstance(
-							FoodOverhaulXFarmersDelight_StatusEffects.STUFFED_PUMPKIN_FOOD_EFFECT,
+							FoodOverhaulXFarmersDelightStatusEffects.STUFFED_PUMPKIN_FOOD_EFFECT,
 							30000,
 							0,
 							false,
@@ -222,7 +222,7 @@ public class FoodOverhaulXFarmersDelight_Blocks {
 	public static FoodBlockEntity.FoodBlockData OVERHAULED_SWEET_BERRY_CHEESECAKE_FOOD_BLOCK_DATA = new FoodBlockEntity.FoodBlockData(
 			List.of(
 					new MobEffectInstance(
-							FoodOverhaulXFarmersDelight_StatusEffects.SWEET_BERRY_CHEESECAKE_FOOD_EFFECT,
+							FoodOverhaulXFarmersDelightStatusEffects.SWEET_BERRY_CHEESECAKE_FOOD_EFFECT,
 							30000,
 							0,
 							false,

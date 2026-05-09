@@ -3,7 +3,7 @@ package com.github.theredbrain.foodoverhaulxfarmersdelight.registry;
 import com.github.theredbrain.foodoverhaulxfarmersdelight.config.ServerConfig;
 import me.fzzyhmstrs.fzzy_config.api.ConfigApiJava;
 
-public class FoodOverhaulXFarmersDelight_Configs {
+public class FoodOverhaulXFarmersDelightConfigs {
 	//instance of your config loaded from file and automatically registered to the SyncedConfigRegistry and ClientConfigRegistry using the getId() method
 	//ConfigApiJava can come in handy to avoid pernicious compiler errors depending on your IDE and gradle setup.
 	public static ServerConfig SERVER_CONFIG = ConfigApiJava.registerAndLoadConfig(ServerConfig::new);

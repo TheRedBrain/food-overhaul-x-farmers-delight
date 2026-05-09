@@ -5,9 +5,9 @@ import com.github.theredbrain.foodoverhaulxfarmersdelight.compat.ManaAttributesC
 import com.github.theredbrain.foodoverhaulxfarmersdelight.compat.OverhauledDamageCompat;
 import com.github.theredbrain.foodoverhaulxfarmersdelight.compat.StaminaAttributesCompat;
 import com.github.theredbrain.foodoverhaulxfarmersdelight.config.ServerConfig;
-import com.github.theredbrain.foodoverhaulxfarmersdelight.registry.FoodOverhaulXFarmersDelight_Blocks;
-import com.github.theredbrain.foodoverhaulxfarmersdelight.registry.FoodOverhaulXFarmersDelight_Configs;
-import com.github.theredbrain.foodoverhaulxfarmersdelight.registry.FoodOverhaulXFarmersDelight_StatusEffects;
+import com.github.theredbrain.foodoverhaulxfarmersdelight.registry.FoodOverhaulXFarmersDelightBlocks;
+import com.github.theredbrain.foodoverhaulxfarmersdelight.registry.FoodOverhaulXFarmersDelightConfigs;
+import com.github.theredbrain.foodoverhaulxfarmersdelight.registry.FoodOverhaulXFarmersDelightStatusEffects;
 import com.github.theredbrain.foodoverhaulxfarmersdelight.registry.ModifyDataComponentHelper;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.loader.api.FabricLoader;
@@ -28,7 +28,7 @@ public class FoodOverhaulXFarmersDelight implements ModInitializer {
 	public static final boolean isStaminaAttributesLoaded = FabricLoader.getInstance().isModLoaded("staminaattributes");
 
 	public static void addModdedAttributesToFoodEffects() {
-		ServerConfig serverConfig = FoodOverhaulXFarmersDelight_Configs.SERVER_CONFIG;
+		ServerConfig serverConfig = FoodOverhaulXFarmersDelightConfigs.SERVER_CONFIG;
 		if (isHealthRegenerationOverhaulLoaded && serverConfig.enable_health_regeneration_overhaul_compatibility.get()) {
 			HealthRegenerationOverhaulCompat.addAttributes();
 		}
@@ -47,9 +47,9 @@ public class FoodOverhaulXFarmersDelight implements ModInitializer {
 	public void onInitialize() {
 		LOGGER.info("Delightfully overhauled Food!");
 
-		FoodOverhaulXFarmersDelight_Blocks.bootstrap();
-		FoodOverhaulXFarmersDelight_Configs.bootstrap();
-		FoodOverhaulXFarmersDelight_StatusEffects.bootstrap();
+		FoodOverhaulXFarmersDelightBlocks.bootstrap();
+		FoodOverhaulXFarmersDelightConfigs.bootstrap();
+		FoodOverhaulXFarmersDelightStatusEffects.bootstrap();
 
 		ModifyDataComponentHelper.init();
 	}

@@ -9,7 +9,7 @@ import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 
-public class FoodOverhaulXFarmersDelight_StatusEffects {
+public class FoodOverhaulXFarmersDelightStatusEffects {
 
 	public static Holder<MobEffect> APPLE_CIDER_FOOD_EFFECT;
 	public static Holder<MobEffect> APPLE_PIE_FOOD_EFFECT;
