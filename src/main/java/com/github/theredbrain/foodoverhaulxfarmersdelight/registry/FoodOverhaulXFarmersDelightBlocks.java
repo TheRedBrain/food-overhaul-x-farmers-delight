@@ -39,7 +39,7 @@ public class FoodOverhaulXFarmersDelightBlocks {
 			List.of(
 					new MobEffectInstance(
 							FoodOverhaulXFarmersDelightStatusEffects.APPLE_PIE_FOOD_EFFECT,
-							30000,
+							12000,
 							0,
 							false,
 							false,
@@ -61,7 +61,7 @@ public class FoodOverhaulXFarmersDelightBlocks {
 			List.of(
 					new MobEffectInstance(
 							FoodOverhaulXFarmersDelightStatusEffects.CHOCOLATE_PIE_FOOD_EFFECT,
-							30000,
+							12000,
 							0,
 							false,
 							false,
@@ -83,7 +83,7 @@ public class FoodOverhaulXFarmersDelightBlocks {
 			List.of(
 					new MobEffectInstance(
 							FoodOverhaulXFarmersDelightStatusEffects.GLEAMING_SALAD_FOOD_EFFECT,
-							30000,
+							24000,
 							0,
 							false,
 							false,
@@ -91,7 +91,7 @@ public class FoodOverhaulXFarmersDelightBlocks {
 					),
 					new MobEffectInstance(
 							MobEffects.GLOWING,
-							30000,
+							24000,
 							0,
 							false,
 							false,
@@ -113,7 +113,7 @@ public class FoodOverhaulXFarmersDelightBlocks {
 			List.of(
 					new MobEffectInstance(
 							FoodOverhaulXFarmersDelightStatusEffects.HONEY_GLAZED_HAM_FOOD_EFFECT,
-							30000,
+							24000,
 							0,
 							false,
 							false,
@@ -135,7 +135,7 @@ public class FoodOverhaulXFarmersDelightBlocks {
 			List.of(
 					new MobEffectInstance(
 							FoodOverhaulVanillaFoodsStatusEffects.PUMPKIN_PIE_FOOD_EFFECT,
-							30000,
+							12000,
 							0,
 							false,
 							false,
@@ -157,7 +157,7 @@ public class FoodOverhaulXFarmersDelightBlocks {
 			List.of(
 					new MobEffectInstance(
 							FoodOverhaulXFarmersDelightStatusEffects.ROAST_CHICKEN_FOOD_EFFECT,
-							30000,
+							24000,
 							0,
 							false,
 							false,
@@ -179,7 +179,7 @@ public class FoodOverhaulXFarmersDelightBlocks {
 			List.of(
 					new MobEffectInstance(
 							FoodOverhaulXFarmersDelightStatusEffects.SHEPHERDS_PIE_FOOD_EFFECT,
-							30000,
+							24000,
 							0,
 							false,
 							false,
@@ -201,7 +201,7 @@ public class FoodOverhaulXFarmersDelightBlocks {
 			List.of(
 					new MobEffectInstance(
 							FoodOverhaulXFarmersDelightStatusEffects.STUFFED_PUMPKIN_FOOD_EFFECT,
-							30000,
+							24000,
 							0,
 							false,
 							false,
@@ -223,7 +223,7 @@ public class FoodOverhaulXFarmersDelightBlocks {
 			List.of(
 					new MobEffectInstance(
 							FoodOverhaulXFarmersDelightStatusEffects.SWEET_BERRY_CHEESECAKE_FOOD_EFFECT,
-							30000,
+							12000,
 							0,
 							false,
 							false,
