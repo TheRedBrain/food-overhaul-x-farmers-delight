@@ -142,191 +142,86 @@ public class FoodOverhaulXFarmersDelightStatusEffects {
 
 	static {
 		// region --- Attribute Modifiers ---
-		APPLE_CIDER_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.apple_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		APPLE_PIE_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.baked_potato_food_effect"), 10.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
 		BACON_AND_EGGS_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.beef_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.bacon_and_eggs_food_effect"), 12.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		BACON_SANDWICH_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.beetroot_food_effect"), 1.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.bacon_sandwich_food_effect"), 6.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		BAKED_COD_STEW_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.beetroot_soup_food_effect"), 15.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.baked_cod_stew_food_effect"), 2.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		BARBECUE_STICK_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.bread_food_effect"), 10.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.barbecue_stick_food_effect"), 6.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		BEEF_STEW_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.brown_mushroom_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		BONE_BROTH_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.cake_food_effect"), 10.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		CABBAGE_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.carrot_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.beef_stew_food_effect"), 6.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		CABBAGE_ROLLS_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.chicken_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.cabbage_rolls_food_effect"), 4.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		CHICKEN_SANDWICH_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.chorus_fruit_food_effect"), 1.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.chicken_sandwich_food_effect"), 6.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		CHICKEN_SOUP_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.cocoa_beans_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		CHOCOLATE_PIE_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.cod_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.chicken_soup_food_effect"), 6.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		COD_ROLL_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.cooked_beef_food_effect"), 10.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		COOKED_RICE_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.cooked_chicken_food_effect"), 10.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.cod_roll_food_effect"), 4.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		DUMPLINGS_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.cooked_cod_food_effect"), 10.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		EGG_SANDWICH_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.cooked_mutton_food_effect"), 10.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.dumplings_food_effect"), 6.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		FISH_STEW_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.cooked_porkchop_food_effect"), 10.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		FRIED_EGG_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.cooked_rabbit_food_effect"), 10.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		FRIED_RICE_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.cooked_salmon_food_effect"), 10.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		FRUIT_SALAD_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.cookie_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		GLEAMING_SALAD_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.cookie_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		GLOW_BERRY_CUSTARD_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.dried_kelp_food_effect"), 1.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.fish_stew_food_effect"), 2.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		GRILLED_SALMON_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.enchanted_golden_apple_food_effect"), 15.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		HAM_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.glow_berries_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.grilled_salmon_food_effect"), 2.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		HAMBURGER_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.golden_apple_food_effect"), 10.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		HONEY_COOKIE_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.golden_carrot_food_effect"), 10.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.hamburger_food_effect"), 6.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		HONEY_GLAZED_HAM_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.melon_slice_food_effect"), 3.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		HOT_COCOA_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.mushroom_stew_food_effect"), 10.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		KELP_ROLL_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.mutton_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		MELON_JUICE_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.porkchop_porkchop_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		MELON_POPSICLE_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.potato_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		MIXED_SALAD_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.pumpkin_pie_food_effect"), 10.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		MUSHROOM_RICE_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.rabbit_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.honey_glazed_ham_food_effect"), 8.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		MUTTON_WRAP_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.rabbit_stew_food_effect"), 15.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		NETHER_SALAD_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.salmon_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.mutton_wrap_food_effect"), 6.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		NOODLE_SOUP_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.sugar_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		ONION_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.suspicious_stew_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		ONION_SOUP_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.suspicious_stew_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.noodle_soup_food_effect"), 6.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		PASTA_WITH_MEATBALLS_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.sweet_berries_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.pasta_with_meatballs_food_effect"), 6.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		PASTA_WITH_MUTTON_CHOP_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		PIE_CRUST_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		PUMPKIN_SLICE_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.pasta_with_mutton_chop_food_effect"), 6.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		PUMPKIN_SOUP_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		RATATOUILLE_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		RAW_PASTA_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.pumpkin_soup_food_effect"), 6.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		ROAST_CHICKEN_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.roast_chicken_food_effect"), 6.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		ROASTED_MUTTON_CHOPS_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.roasted_mutton_chops_food_effect"), 6.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		SALMON_ROLL_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.salmon_roll_food_effect"), 4.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		SHEPHERDS_PIE_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.shepherds_pie_food_effect"), 18.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		SMOKED_HAM_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.smoked_ham_food_effect"), 8.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		SQUID_INK_PASTA_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.squid_ink_pasta_food_effect"), 2.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		STEAK_AND_POTATOES_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.steak_and_potatoes_food_effect"), 6.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		STUFFED_POTATO_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		STUFFED_PUMPKIN_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		SWEET_BERRY_CHEESECAKE_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		SWEET_BERRY_COOKIE_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		TOMATO_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		TOMATO_SAUCE_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		VEGETABLE_NOODLES_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		VEGETABLE_SOUP_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		WHEAT_DOUGH_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.tropical_fish_food_effect"), 5.0F, AttributeModifier.Operation.ADD_VALUE)
+				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulXFarmersDelight.identifier("effect.stuffed_potato_food_effect"), 6.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		FoodOverhaulXFarmersDelight.addModdedAttributesToFoodEffects();
 		// endregion --- Attribute Modifiers ---
