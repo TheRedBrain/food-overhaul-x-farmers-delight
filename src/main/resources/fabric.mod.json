@@ -32,7 +32,8 @@
 		"minecraft": "~${minecraft_version}",
 		"fabric-api": "*",
 		"foodoverhaul": ">=${food_overhaul_version}",
-		"foodoverhaulvanillafoods": ">=${food_overhaul_vanilla_foods_version}"
+		"foodoverhaulvanillafoods": ">=${food_overhaul_vanilla_foods_version}",
+		"farmersdelight": ">=${farmers_delight_refabricated_version}+refabricated"
 	},
 	"suggests": {
 		"healthregenerationoverhaul": "*",
