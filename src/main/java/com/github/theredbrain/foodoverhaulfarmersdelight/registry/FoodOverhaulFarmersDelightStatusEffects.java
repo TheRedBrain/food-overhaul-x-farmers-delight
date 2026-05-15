@@ -166,9 +166,6 @@ public class FoodOverhaulFarmersDelightStatusEffects {
 		CHICKEN_SOUP_FOOD_EFFECT_INSTANCE
 				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulFarmersDelight.identifier("effect.chicken_soup_food_effect"), 6.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
-		COD_ROLL_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulFarmersDelight.identifier("effect.cod_roll_food_effect"), 4.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
 		DUMPLINGS_FOOD_EFFECT_INSTANCE
 				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulFarmersDelight.identifier("effect.dumplings_food_effect"), 6.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
@@ -204,9 +201,6 @@ public class FoodOverhaulFarmersDelightStatusEffects {
 		;
 		ROASTED_MUTTON_CHOPS_FOOD_EFFECT_INSTANCE
 				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulFarmersDelight.identifier("effect.roasted_mutton_chops_food_effect"), 6.0F, AttributeModifier.Operation.ADD_VALUE)
-		;
-		SALMON_ROLL_FOOD_EFFECT_INSTANCE
-				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulFarmersDelight.identifier("effect.salmon_roll_food_effect"), 4.0F, AttributeModifier.Operation.ADD_VALUE)
 		;
 		SHEPHERDS_PIE_FOOD_EFFECT_INSTANCE
 				.addAttributeModifier(Attributes.MAX_HEALTH, FoodOverhaulFarmersDelight.identifier("effect.shepherds_pie_food_effect"), 18.0F, AttributeModifier.Operation.ADD_VALUE)
